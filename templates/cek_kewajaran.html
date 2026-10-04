@@ -1,0 +1,100 @@
+{% extends "base.html" %} {% block title %}Cek Kewajaran Harga{% endblock %} {%
+block content %}
+<div class="app-shell">
+  <div class="app-top">
+    <div class="app-top-left">
+      <div class="eyebrow" style="color: rgba(255, 255, 255, 0.75)"></div>
+      <h1 style="color: #fff">Cek Kewajaran Harga</h1>
+    </div>
+    <div class="app-top-right">
+      SUMBER: <b>SUSENAS</b><br />PERIODE: <b>MARET</b>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="form-col">
+      <div class="card-title">Entri Harga Hasil Wawancara</div>
+
+      <label for="search">Komoditas</label>
+      <div class="search-wrap">
+        <input
+          type="text"
+          id="search"
+          placeholder="Ketik nama komoditas... misal: beras, cabe, listrik"
+          autocomplete="off"
+        />
+        <div id="suggestions" class="suggestions hidden"></div>
+      </div>
+      <div class="hint" id="satuan-hint">Satuan: &mdash;</div>
+
+      <label for="harga">Harga Dilaporkan Responden (Rp)</label>
+      <input
+        type="text"
+        id="harga"
+        class="price-input"
+        placeholder="0"
+        inputmode="numeric"
+        disabled
+      />
+
+      <button class="btn-check" id="btn-check" disabled>
+        Periksa Kewajaran Harga
+      </button>
+    </div>
+
+    <div>
+      <div class="result-zone" id="result-zone">
+        <div class="result-empty">
+          Belum ada pemeriksaan &mdash; cari komoditas dan masukkan harga di
+          sebelah kiri.
+        </div>
+      </div>
+      <div class="tally">
+        <div class="tally-box">
+          <div class="tally-num" id="tally-total">0</div>
+          <div class="tally-label">Diperiksa</div>
+        </div>
+        <div class="tally-box">
+          <div class="tally-num green" id="tally-ok">0</div>
+          <div class="tally-label">Wajar</div>
+        </div>
+        <div class="tally-box">
+          <div class="tally-num red" id="tally-bad">0</div>
+          <div class="tally-label">Perlu Konfirmasi</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ledger-head">
+    <div class="card-title">Riwayat Sesi Ini</div>
+    <div class="ledger-head-actions">
+      <button class="btn-export" id="btn-export" disabled>Unduh Excel</button>
+      <button class="btn-reset" id="btn-reset">Kosongkan Riwayat</button>
+    </div>
+  </div>
+  <div class="ledger-scroll">
+    <table class="k-table">
+      <thead>
+        <tr>
+          <th>Komoditas</th>
+          <th>Harga</th>
+          <th class="right">Status</th>
+        </tr>
+      </thead>
+      <tbody id="ledger-body"></tbody>
+    </table>
+    <div class="k-empty" id="ledger-empty">Rekap masih kosong.</div>
+  </div>
+  <p class="about-text" style="margin-top: 14px">
+    Riwayat di atas disimpan secara lokal pada peramban (browser) ini dan akan
+    tetap tersedia meskipun pengguna berpindah menu atau memuat ulang (refresh)
+    halaman. Riwayat akan terhapus apabila tombol &ldquo;Kosongkan
+    Riwayat&rdquo; ditekan atau data peramban dibersihkan. Data tersebut tidak
+    dikirim maupun disimpan ke server.
+  </p>
+</div>
+{% endblock %} {% block scripts %}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+{% endblock %}

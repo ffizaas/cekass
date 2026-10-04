@@ -1,0 +1,8 @@
+Flask>=3.0
+openpyxl>=3.1
+statsmodels>=0.14
+pandas>=2.2
+numpy>=1.26
+gunicorn>=21
+requests>=2.31
+APScheduler>=3.10

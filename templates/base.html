@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      {% block title %}Alat Bantu Harga Komoditas{% endblock %} — Susenas
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <a href="{{ url_for('home') }}" class="nav-brand">
+        <span class="logo-badge">
+          <img
+            src="{{ url_for('static', filename='images/logo-bps.png') }}"
+            alt="Logo Instansi"
+            onerror="this.parentElement.style.display = 'none'"
+          />
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">CEKAS</span>
+          <span class="brand-subtitle">BPS KOTA TASIKMALAYA</span>
+        </span>
+      </a>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        aria-label="Buka menu navigasi"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a
+          href="{{ url_for('home') }}"
+          class="{{ 'active' if active_page == 'home' else '' }}"
+          >Beranda</a
+        >
+        <a
+          href="{{ url_for('cek_kewajaran') }}"
+          class="{{ 'active' if active_page == 'cek' else '' }}"
+          >Cek Kewajaran</a
+        >
+        <a
+          href="{{ url_for('komoditas') if komoditas_ready else '#' }}"
+          class="{{ 'active' if active_page == 'komoditas' else '' }}{{ ' disabled' if not komoditas_ready else '' }}"
+          >Referensi Harga</a
+        >
+        <a
+          href="{{ url_for('prediksi') if prediksi_ready else '#' }}"
+          class="{{ 'active' if active_page == 'prediksi' else '' }}{{ ' disabled' if not prediksi_ready else '' }}"
+          >Prediksi Harga</a
+        >
+        <a
+          href="{{ url_for('about') if about_ready else '#' }}"
+          class="{{ 'active' if active_page == 'about' else '' }}{{ ' disabled' if not about_ready else '' }}"
+          >Tentang</a
+        >
+      </div>
+    </nav>
+
+    <div class="nav-overlay" id="navOverlay"></div>
+    <div class="page-content">{% block content %}{% endblock %}</div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>
+          &copy; 2026 — Dibuat sebagai bagian dari Kerja Praktek di BPS Kota
+          Tasikmalaya
+        </span>
+      </div>
+    </footer>
+
+    <script>
+      // Toggle panel navigasi (geser dari samping) -- cuma aktif kepakai
+      // pas .nav-toggle keliatan (lihat @media di style.css, breakpoint HP).
+      (function () {
+        var toggle = document.getElementById("navToggle");
+        var overlay = document.getElementById("navOverlay");
+        if (!toggle) return;
+
+        function tutupMenu() {
+          document.body.classList.remove("nav-open");
+          toggle.setAttribute("aria-expanded", "false");
+        }
+
+        toggle.addEventListener("click", function () {
+          var terbuka = document.body.classList.toggle("nav-open");
+          toggle.setAttribute("aria-expanded", terbuka ? "true" : "false");
+        });
+
+        // Tutup pas overlay gelap di luar panel diklik
+        if (overlay) overlay.addEventListener("click", tutupMenu);
+
+        // Tutup pas tombol Esc ditekan
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") tutupMenu();
+        });
+
+        // Tutup otomatis pas salah satu menu diklik, biar gak nyangkut
+        // kebuka pas pindah halaman.
+        document.querySelectorAll(".nav-links a").forEach(function (a) {
+          a.addEventListener("click", tutupMenu);
+        });
+      })();
+    </script>
+
+    {% block scripts %}{% endblock %}
+  </body>
+</html>

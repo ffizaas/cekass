@@ -1,0 +1,189 @@
+{% extends "base.html" %} {% block title %}Beranda{% endblock %} {% block
+content %}
+<section class="hero">
+  <div class="eyebrow">BPS Kota Tasikmalaya (32/78)</div>
+  <h1 class="hero-title">
+    <span class="kata"
+      ><span class="cek c">C</span><span class="cek e">E</span
+      ><span class="cek k">K</span><span class="cek a">A</span
+      ><span class="cek s">S</span>:</span
+    >
+    <span class="kata"><span class="cek c">C</span>ek</span>
+    <span class="kata">K<span class="cek e">e</span>wajaran</span>
+    <span class="kata">dan</span>
+    <span class="kata">Predi<span class="cek k">k</span>si</span>
+    <span class="kata">H<span class="cek a">a</span>rga</span>
+    <span class="kata">Komodita<span class="cek s">s</span></span>
+  </h1>
+
+  <p class="hero-subtitle">
+    Sistem informasi pendukung kegiatan Survei Sosial Ekonomi Nasional (Susenas)
+    di lingkungan BPS Kota Tasikmalaya, mencakup pemeriksaan kewajaran harga,
+    referensi komoditas, dan pemantauan tren harga pasar
+  </p>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-num">{{ jumlah_komoditas_susenas }}</div>
+      <div class="hero-stat-label">Komoditas Susenas</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">{{ jumlah_komoditas_prediksi }}</div>
+      <div class="hero-stat-label">Komoditas Terprediksi</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">1&ndash;14</div>
+      <div class="hero-stat-label">Hari Jangka Prediksi</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">2</div>
+      <div class="hero-stat-label">Sumber Data</div>
+    </div>
+  </div>
+</section>
+
+<section class="menu-grid">
+  <a href="{{ url_for('cek_kewajaran') }}" class="menu-card">
+    <span class="menu-icon biru">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="12" cy="12" r="9" />
+        <path d="M8 12.5l2.5 2.5 5.5-5.5" />
+      </svg>
+    </span>
+    <span class="menu-tag">Tersedia</span>
+    <h2>Cek Kewajaran Harga</h2>
+    <p>
+      Cari komoditas dan masukkan harga hasil wawancara untuk memeriksa
+      kewajarannya secara otomatis.
+    </p>
+  </a>
+
+  <a
+    href="{{ url_for('komoditas') if komoditas_ready else '#' }}"
+    class="menu-card {{ '' if komoditas_ready else 'disabled' }}"
+  >
+    <span class="menu-icon hijau">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M6 4h9l3 3v13a1 1 0 01-1 1H6a1 1 0 01-1-1V5a1 1 0 011-1z" />
+        <line x1="8" y1="10.5" x2="16" y2="10.5" />
+        <line x1="8" y1="14.5" x2="16" y2="14.5" />
+        <line x1="8" y1="18" x2="12.5" y2="18" />
+      </svg>
+    </span>
+    <span class="menu-tag"
+      >{{ 'Tersedia' if komoditas_ready else 'Segera hadir' }}</span
+    >
+    <h2>Referensi Harga</h2>
+    <p>Lihat seluruh komoditas Susenas beserta satuan dan batas harganya.</p>
+  </a>
+  <a
+    href="{{ url_for('prediksi') if prediksi_ready else '#' }}"
+    class="menu-card {{ '' if prediksi_ready else 'disabled' }}"
+  >
+    <span class="menu-icon oranye">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <polyline points="3 17 9 11 13 15 21 7" />
+        <polyline points="15 7 21 7 21 13" />
+      </svg>
+    </span>
+    <span class="menu-tag"
+      >{{ 'Tersedia' if prediksi_ready else 'Segera hadir' }}</span
+    >
+    <h2>Prediksi Harga</h2>
+    <p>
+      Lihat komoditas apa saja yang diperkirakan naik/turun beberapa hari ke
+      depan, berdasarkan tren harga pasar harian.
+    </p>
+  </a>
+
+  <a
+    href="{{ url_for('about') if about_ready else '#' }}"
+    class="menu-card {{ '' if about_ready else 'disabled' }}"
+  >
+    <span class="menu-icon netral">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <circle cx="12" cy="12" r="9" />
+        <line x1="12" y1="11" x2="12" y2="16.5" />
+        <circle cx="12" cy="7.7" r="1" fill="currentColor" stroke="none" />
+      </svg>
+    </span>
+    <span class="menu-tag"
+      >{{ 'Tersedia' if about_ready else 'Segera hadir' }}</span
+    >
+    <h2>Tentang</h2>
+    <p>Informasi instansi dan latar belakang dibuatnya website ini.</p>
+  </a>
+</section>
+{% endblock %} {% block scripts %}
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const title = document.querySelector(".hero-title");
+    if (!title) return;
+
+    function proses(node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const teks = node.textContent;
+        const frag = document.createDocumentFragment();
+        [...teks].forEach((ch) => {
+          const span = document.createElement("span");
+          span.className = "gelombang";
+          span.innerHTML = ch === " " ? "&nbsp;" : ch;
+          frag.appendChild(span);
+        });
+        node.replaceWith(frag);
+      } else if (node.nodeType === Node.ELEMENT_NODE) {
+        [...node.childNodes].forEach(proses);
+      }
+    }
+
+    [...title.childNodes].forEach(proses);
+
+    const semuaHuruf = title.querySelectorAll(".gelombang");
+    semuaHuruf.forEach((el, i) => {
+      el.style.setProperty("--i", i);
+    });
+
+    const hurufTerakhir = semuaHuruf[semuaHuruf.length - 1];
+    if (hurufTerakhir) {
+      hurufTerakhir.addEventListener(
+        "animationiteration",
+        function () {
+          semuaHuruf.forEach((el) => {
+            el.style.animation = "none";
+          });
+        },
+        { once: true },
+      );
+    }
+  });
+</script>
+{% endblock %}

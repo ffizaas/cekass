@@ -1,0 +1,44 @@
+{% extends "base.html" %} {% block title %}Daftar Komoditas{% endblock %} {%
+block content %}
+<section class="page-wide">
+  <div class="eyebrow">Susenas — Kota Tasikmalaya (32/78)</div>
+  <h1 class="hero-title small">Daftar Komoditas</h1>
+  <p class="hero-subtitle left">
+    Seluruh komoditas yang dipakai dalam kuesioner Susenas, beserta satuan dan
+    batas harga wajar yang digunakan BPS untuk validasi.
+  </p>
+
+  <div class="toolbar">
+    <input
+      type="text"
+      id="k-search"
+      class="k-search"
+      placeholder="Cari komoditas..."
+    />
+    <a href="{{ url_for('kelola_data') }}" class="btn-kelola-data"
+      >Kelola Data</a
+    >
+  </div>
+
+  <p id="k-count" class="k-count"></p>
+
+  <div class="table-wrap">
+    <table class="k-table">
+      <thead>
+        <tr>
+          <th>Nama Komoditas</th>
+          <th>Satuan</th>
+          <th class="right">Batas Wajar (Rp)</th>
+        </tr>
+      </thead>
+      <tbody id="k-body"></tbody>
+    </table>
+  </div>
+</section>
+
+<script id="komoditas-data" type="application/json">
+  {{ data|tojson }}
+</script>
+{% endblock %} {% block scripts %}
+<script src="{{ url_for('static', filename='komoditas.js') }}"></script>
+{% endblock %}
