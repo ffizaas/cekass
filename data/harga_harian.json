@@ -33094,5 +33094,6389 @@
     "tanggal": "2026-10-02",
     "harga": 25400,
     "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-05",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-05",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-05",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-05",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-05",
+    "harga": 15400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-05",
+    "harga": 14900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-05",
+    "harga": 16400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-05",
+    "harga": 15900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-05",
+    "harga": 58750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-05",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-05",
+    "harga": 47500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-05",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-05",
+    "harga": 40000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-05",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-05",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-05",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-05",
+    "harga": 18250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-05",
+    "harga": 21400,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-05",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-05",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-05",
+    "harga": 25250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-06",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-06",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-06",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-06",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-06",
+    "harga": 15400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-06",
+    "harga": 14900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-06",
+    "harga": 16400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-06",
+    "harga": 15900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-06",
+    "harga": 58750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-06",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-06",
+    "harga": 47500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-06",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-06",
+    "harga": 40000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-06",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-06",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-06",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-06",
+    "harga": 18250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-06",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-06",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-06",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-06",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-07",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-07",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-07",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-07",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-07",
+    "harga": 15400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-07",
+    "harga": 14900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-07",
+    "harga": 16400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-07",
+    "harga": 15900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-07",
+    "harga": 58750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-07",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-07",
+    "harga": 47500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-07",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-07",
+    "harga": 40000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-07",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-07",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-07",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-07",
+    "harga": 18250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-07",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-07",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-07",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-07",
+    "harga": 24900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-08",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-08",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-08",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-08",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-08",
+    "harga": 15400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-08",
+    "harga": 14900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-08",
+    "harga": 16400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-08",
+    "harga": 15900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-08",
+    "harga": 58750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-08",
+    "harga": 68750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-08",
+    "harga": 47500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-08",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-08",
+    "harga": 41000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-08",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-08",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-08",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-08",
+    "harga": 18250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-08",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-08",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-08",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-08",
+    "harga": 24900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-09",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-09",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-09",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-09",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-09",
+    "harga": 15400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-09",
+    "harga": 14900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-09",
+    "harga": 16400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-09",
+    "harga": 15900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-09",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-09",
+    "harga": 68750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-09",
+    "harga": 47500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-09",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-09",
+    "harga": 41000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-09",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-09",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-09",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-09",
+    "harga": 18250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-09",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-09",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-09",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-09",
+    "harga": 24900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-12",
+    "harga": 34000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-12",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-12",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-12",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-12",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-12",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-12",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-12",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-12",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-12",
+    "harga": 75000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-12",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-12",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-12",
+    "harga": 40500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-12",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-12",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-12",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-12",
+    "harga": 18500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-12",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-12",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-12",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-12",
+    "harga": 24900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-13",
+    "harga": 34000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-13",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-13",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-13",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-13",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-13",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-13",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-13",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-13",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-13",
+    "harga": 75000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-13",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-13",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-13",
+    "harga": 40500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-13",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-13",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-13",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-13",
+    "harga": 18500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-13",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-13",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-13",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-13",
+    "harga": 24900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-14",
+    "harga": 33500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-14",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-14",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-14",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-14",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-14",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-14",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-14",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-14",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-14",
+    "harga": 78750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-14",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-14",
+    "harga": 82500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-14",
+    "harga": 40000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-14",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-14",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-14",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-14",
+    "harga": 18500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-14",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-14",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-14",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-14",
+    "harga": 24900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-15",
+    "harga": 33500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-15",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-15",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-15",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-15",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-15",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-15",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-15",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-15",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-15",
+    "harga": 78750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-15",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-15",
+    "harga": 81250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-15",
+    "harga": 40000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-15",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-15",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-15",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-15",
+    "harga": 18500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-15",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-15",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-15",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-15",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-16",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-16",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-16",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-16",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-16",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-16",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-16",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-16",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-16",
+    "harga": 73750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-16",
+    "harga": 77500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-16",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-16",
+    "harga": 78750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-16",
+    "harga": 40000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-16",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-16",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-16",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-16",
+    "harga": 18500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-16",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-16",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-16",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-16",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-19",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-19",
+    "harga": 35000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-19",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-19",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-19",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-19",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-19",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-19",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-19",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-19",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-19",
+    "harga": 57500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-19",
+    "harga": 73750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-19",
+    "harga": 39500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-19",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-19",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-19",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-19",
+    "harga": 18750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-19",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-19",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-19",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-19",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-20",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-20",
+    "harga": 34250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-20",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-20",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-20",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-20",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-20",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-20",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-20",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-20",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-20",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-20",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-20",
+    "harga": 39500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-20",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-20",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-20",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-20",
+    "harga": 18750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-20",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-20",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-20",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-20",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-21",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-21",
+    "harga": 34250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-21",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-21",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-21",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-21",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-21",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-21",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-21",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-21",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-21",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-21",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-21",
+    "harga": 39500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-21",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-21",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-21",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-21",
+    "harga": 18750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-21",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-21",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-21",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-21",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-22",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-22",
+    "harga": 34250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-22",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-22",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-22",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-22",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-22",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-22",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-22",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-22",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-22",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-22",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-22",
+    "harga": 39500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-22",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-22",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-22",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-22",
+    "harga": 18750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-22",
+    "harga": 21250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-22",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-22",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-22",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-23",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-23",
+    "harga": 34250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-23",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-23",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-23",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-23",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-23",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-23",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-23",
+    "harga": 65000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-23",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-23",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-23",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-23",
+    "harga": 39500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-23",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-23",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-23",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-23",
+    "harga": 18750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-23",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-23",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-23",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-23",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-26",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-26",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-26",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-26",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-26",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-26",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-26",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-26",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-26",
+    "harga": 62500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-26",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-26",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-26",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-26",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-26",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-26",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-26",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-26",
+    "harga": 18900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-26",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-26",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-26",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-26",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-27",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-27",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-27",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-27",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-27",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-27",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-27",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-27",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-27",
+    "harga": 61250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-27",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-27",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-27",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-27",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-27",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-27",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-27",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-27",
+    "harga": 18900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-27",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-27",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-27",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-27",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-28",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-28",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-28",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-28",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-28",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-28",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-28",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-28",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-28",
+    "harga": 57500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-28",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-28",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-28",
+    "harga": 65000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-28",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-28",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-28",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-28",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-28",
+    "harga": 18900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-28",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-28",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-28",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-28",
+    "harga": 25000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-29",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-29",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-29",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-29",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-29",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-29",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-29",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-29",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-29",
+    "harga": 56250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-29",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-29",
+    "harga": 58750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-29",
+    "harga": 62500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-29",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-29",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-29",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-29",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-29",
+    "harga": 18900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-29",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-29",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-29",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-29",
+    "harga": 24500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-10-30",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-10-30",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-10-30",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-10-30",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-10-30",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-10-30",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-10-30",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-10-30",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-10-30",
+    "harga": 56250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-10-30",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-10-30",
+    "harga": 58750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-10-30",
+    "harga": 62500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-10-30",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-10-30",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-10-30",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-10-30",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-10-30",
+    "harga": 18900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-10-30",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-10-30",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-10-30",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-10-30",
+    "harga": 24500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-02",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-02",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-02",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-02",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-02",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-02",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-02",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-02",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-02",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-02",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-02",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-02",
+    "harga": 58750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-02",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-02",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-02",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-02",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-02",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-02",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-02",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-02",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-02",
+    "harga": 24500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-03",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-03",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-03",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-03",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-03",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-03",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-03",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-03",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-03",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-03",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-03",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-03",
+    "harga": 60000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-03",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-03",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-03",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-03",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-03",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-03",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-03",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-03",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-03",
+    "harga": 24250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-04",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-04",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-04",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-04",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-04",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-04",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-04",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-04",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-04",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-04",
+    "harga": 72500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-04",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-04",
+    "harga": 61250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-04",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-04",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-04",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-04",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-04",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-04",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-04",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-04",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-04",
+    "harga": 24250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-05",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-05",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-05",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-05",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-05",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-05",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-05",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-05",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-05",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-05",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-05",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-05",
+    "harga": 61250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-05",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-05",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-05",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-05",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-05",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-05",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-05",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-05",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-05",
+    "harga": 24250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-06",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-06",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-06",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-06",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-06",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-06",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-06",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-06",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-06",
+    "harga": 53750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-06",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-06",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-06",
+    "harga": 61250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-06",
+    "harga": 37750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-06",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-06",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-06",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-06",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-06",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-06",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-06",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-06",
+    "harga": 24500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-09",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-09",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-09",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-09",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-09",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-09",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-09",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-09",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-09",
+    "harga": 48750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-09",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-09",
+    "harga": 52500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-09",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-09",
+    "harga": 36750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-09",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-09",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-09",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-09",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-09",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-09",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-09",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-09",
+    "harga": 24400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-10",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-10",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-10",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-10",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-10",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-10",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-10",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-10",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-10",
+    "harga": 48750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-10",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-10",
+    "harga": 52500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-10",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-10",
+    "harga": 37750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-10",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-10",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-10",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-10",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-10",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-10",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-10",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-10",
+    "harga": 24400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-11",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-11",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-11",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-11",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-11",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-11",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-11",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-11",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-11",
+    "harga": 50000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-11",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-11",
+    "harga": 52500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-11",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-11",
+    "harga": 37750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-11",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-11",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-11",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-11",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-11",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-11",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-11",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-11",
+    "harga": 24400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-12",
+    "harga": 33750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-12",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-12",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-12",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-12",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-12",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-12",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-12",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-12",
+    "harga": 50000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-12",
+    "harga": 76250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-12",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-12",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-12",
+    "harga": 37750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-12",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-12",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-12",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-12",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-12",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-12",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-12",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-12",
+    "harga": 24400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-13",
+    "harga": 36500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-13",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-13",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-13",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-13",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-13",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-13",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-13",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-13",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-13",
+    "harga": 75000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-13",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-13",
+    "harga": 67500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-13",
+    "harga": 38250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-13",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-13",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-13",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-13",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-13",
+    "harga": 21000,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-13",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-13",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-13",
+    "harga": 24400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-16",
+    "harga": 36500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-16",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-16",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-16",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-16",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-16",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-16",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-16",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-16",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-16",
+    "harga": 71250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-16",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-16",
+    "harga": 66250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-16",
+    "harga": 37250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-16",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-16",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-16",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-16",
+    "harga": 19000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-16",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-16",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-16",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-16",
+    "harga": 24250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-17",
+    "harga": 36500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-17",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-17",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-17",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-17",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-17",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-17",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-17",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-17",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-17",
+    "harga": 68750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-17",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-17",
+    "harga": 66250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-17",
+    "harga": 37250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-17",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-17",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-17",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-17",
+    "harga": 19150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-17",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-17",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-17",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-17",
+    "harga": 24150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-18",
+    "harga": 36500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-18",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-18",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-18",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-18",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-18",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-18",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-18",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-18",
+    "harga": 50000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-18",
+    "harga": 65000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-18",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-18",
+    "harga": 66250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-18",
+    "harga": 37250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-18",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-18",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-18",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-18",
+    "harga": 19150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-18",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-18",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-18",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-18",
+    "harga": 24150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-19",
+    "harga": 36500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-19",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-19",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-19",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-19",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-19",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-19",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-19",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-19",
+    "harga": 50000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-19",
+    "harga": 65000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-19",
+    "harga": 51250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-19",
+    "harga": 66250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-19",
+    "harga": 37250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-19",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-19",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-19",
+    "harga": 19400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-19",
+    "harga": 19150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-19",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-19",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-19",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-19",
+    "harga": 24150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-20",
+    "harga": 36750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-20",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-20",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-20",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-20",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-20",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-20",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-20",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-20",
+    "harga": 50000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-20",
+    "harga": 63750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-20",
+    "harga": 52500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-20",
+    "harga": 66250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-20",
+    "harga": 37000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-20",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-20",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-20",
+    "harga": 19650,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-20",
+    "harga": 19150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-20",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-20",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-20",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-20",
+    "harga": 24150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-23",
+    "harga": 36750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-23",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-23",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-23",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-23",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-23",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-23",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-23",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-23",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-23",
+    "harga": 65000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-23",
+    "harga": 52500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-23",
+    "harga": 68750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-23",
+    "harga": 35250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-23",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-23",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-23",
+    "harga": 19650,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-23",
+    "harga": 19150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-23",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-23",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-23",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-23",
+    "harga": 24150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-24",
+    "harga": 37500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-24",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-24",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-24",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-24",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-24",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-24",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-24",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-24",
+    "harga": 62500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-24",
+    "harga": 65000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-24",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-24",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-24",
+    "harga": 36000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-24",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-24",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-24",
+    "harga": 19650,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-24",
+    "harga": 19150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-24",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-24",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-24",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-24",
+    "harga": 24150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Merah",
+    "nama": "Bawang Merah Ukuran Sedang",
+    "tanggal": "2026-11-25",
+    "harga": 37500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Bawang Putih",
+    "nama": "Bawang Putih Ukuran Sedang",
+    "tanggal": "2026-11-25",
+    "harga": 33000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah I",
+    "tanggal": "2026-11-25",
+    "harga": 14400,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Bawah II",
+    "tanggal": "2026-11-25",
+    "harga": 13900,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "3",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium I",
+    "tanggal": "2026-11-25",
+    "harga": 15500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "4",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Medium II",
+    "tanggal": "2026-11-25",
+    "harga": 15000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "5",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super I",
+    "tanggal": "2026-11-25",
+    "harga": 16500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "6",
+    "grup": "Beras",
+    "nama": "Beras Kualitas Super II",
+    "tanggal": "2026-11-25",
+    "harga": 16000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Besar",
+    "tanggal": "2026-11-25",
+    "harga": 66250,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Merah",
+    "nama": "Cabai Merah Keriting",
+    "tanggal": "2026-11-25",
+    "harga": 65000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Hijau",
+    "tanggal": "2026-11-25",
+    "harga": 55000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Cabai Rawit",
+    "nama": "Cabai Rawit Merah",
+    "tanggal": "2026-11-25",
+    "harga": 70000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Ayam",
+    "nama": "Daging Ayam Ras Segar",
+    "tanggal": "2026-11-25",
+    "harga": 36000,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 1",
+    "tanggal": "2026-11-25",
+    "harga": 143750,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Daging Sapi",
+    "nama": "Daging Sapi Kualitas 2",
+    "tanggal": "2026-11-25",
+    "harga": 137500,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Kualitas Premium",
+    "tanggal": "2026-11-25",
+    "harga": 19650,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "2",
+    "grup": "Gula Pasir",
+    "nama": "Gula Pasir Lokal",
+    "tanggal": "2026-11-25",
+    "harga": 19150,
+    "satuan": "Kg"
+  },
+  {
+    "kode": "1",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Curah",
+    "tanggal": "2026-11-25",
+    "harga": 20750,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "2",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 1",
+    "tanggal": "2026-11-25",
+    "harga": 23900,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "3",
+    "grup": "Minyak Goreng",
+    "nama": "Minyak Goreng Kemasan Bermerk 2",
+    "tanggal": "2026-11-25",
+    "harga": 23250,
+    "satuan": "Liter"
+  },
+  {
+    "kode": "1",
+    "grup": "Telur Ayam",
+    "nama": "Telur Ayam",
+    "tanggal": "2026-11-25",
+    "harga": 24150,
+    "satuan": "Kg"
   }
 ]

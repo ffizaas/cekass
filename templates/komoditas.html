@@ -1,23 +1,88 @@
 {% extends "base.html" %} {% block title %}Daftar Komoditas{% endblock %} {%
 block content %}
 <section class="page-wide">
-  <div class="eyebrow">Susenas — Kota Tasikmalaya (32/78)</div>
+  <div class="eyebrow">
+    Susenas (Survei Sosial Ekonomi Nasional) — Kota Tasikmalaya (32/78)
+  </div>
   <h1 class="hero-title small">Daftar Komoditas</h1>
   <p class="hero-subtitle left">
     Seluruh komoditas yang dipakai dalam kuesioner Susenas, beserta satuan dan
     batas harga wajar yang digunakan BPS untuk validasi.
   </p>
 
+  <!-- Toolbar Modern -->
   <div class="toolbar">
-    <input
-      type="text"
-      id="k-search"
-      class="k-search"
-      placeholder="Cari komoditas..."
-    />
-    <a href="{{ url_for('kelola_data') }}" class="btn-kelola-data"
-      >Kelola Data</a
-    >
+    <!-- Grup Kiri: Search & Dropdown -->
+    <div class="toolbar-group">
+      <div class="search-box-wrapper">
+        <svg
+          class="search-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="text"
+          id="k-search"
+          class="k-search"
+          placeholder="Cari komoditas..."
+        />
+      </div>
+
+      <div class="select-wrapper">
+        <select
+          id="k-versi-select"
+          class="k-versi-select"
+          title="Pilih versi data"
+        >
+          {% for v in daftar_versi %}
+          <option value="{{ v.nama_file }}">{{ v.label }}</option>
+          {% endfor %}
+        </select>
+        <svg
+          class="select-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Grup Kanan: Tombol Kelola Data -->
+    <div class="toolbar-action">
+      <a href="{{ url_for('kelola_data') }}" class="btn-kelola-data">
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          style="margin-right: 6px; vertical-align: -2px"
+        >
+          <path
+            d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"
+          ></path>
+          <path
+            d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"
+          ></path>
+        </svg>
+        Kelola Data
+      </a>
+    </div>
   </div>
 
   <p id="k-count" class="k-count"></p>

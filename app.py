@@ -21,7 +21,7 @@ import shutil
 import datetime
 import threading
 from pathlib import Path
-from flask import Flask, render_template, jsonify, request, redirect, url_for, flash, send_from_directory
+from flask import Flask, render_template, jsonify, request, redirect, url_for, flash, send_from_directory, session
 
 from satuan import tentukan_satuan
 from import_master_data import baca_master_data_dari_excel
@@ -151,9 +151,7 @@ def _daftar_riwayat_master():
         {
             "nama_file": f.name,
             "label": label_per_file.get(f.name, "Tanpa nama"),
-            "waktu": datetime.datetime.fromtimestamp(f.stat().st_mtime).strftime(
-                "%d-%m-%Y %H:%M:%S"
-            ),
+            "waktu": datetime.datetime.fromtimestamp(f.stat().st_mtime).strftime("%d-%m-%Y"),
             "ukuran_kb": round(f.stat().st_size / 1024, 1),
         }
         for f in files
@@ -515,7 +513,7 @@ def komoditas():
         daftar_versi.append(
             {
                 "nama_file": item["nama_file"],
-                "label": f"{item['label']} \u00b7 diarsipkan {item['waktu']}",
+                "label": f"{item['label']} \u00b7 (Arsip)",
             }
         )
     return render_template(
@@ -553,8 +551,37 @@ def api_referensi_versi(nama_file):
 
 @app.route("/about")
 def about():
-    return render_template("about.html", active_page="about")
+    return render_template(
+        "about.html", 
+        active_page="about",
+        jumlah_komoditas_susenas=len(MASTER_DATA),
+        jumlah_komoditas_prediksi=len(HARGA_PER_NAMA)
+    )
 
+@app.route("/login", methods=["GET", "POST"])
+def login():
+    # Jika sudah login, langsung ke halaman kelola data
+    if session.get("is_admin"):
+        return redirect(url_for("kelola_data"))
+        
+    if request.method == "POST":
+        password = request.form.get("password", "")
+        if password == UPLOAD_PASSWORD:
+            session["is_admin"] = True
+            flash("Login berhasil! Selamat datang, Pengelola Data.", "success")
+            return redirect(url_for("kelola_data"))
+        else:
+            flash("Kata sandi salah. Silakan coba lagi.", "error")
+            return redirect(url_for("login"))
+            
+    return render_template("login.html", active_page="login")
+
+@app.route("/logout")
+def logout():
+    session.pop("is_admin", None)
+    session.pop('_flashes', None) 
+    flash("Anda telah berhasil logout.", "success")
+    return redirect(url_for("login")) 
 
 # ---------------------------------------------------------------
 # 3b. Kelola Data -- petugas upload file Excel batas kewajaran (format
@@ -582,12 +609,12 @@ def about():
 def kelola_data():
     global MASTER_DATA, DATA_BY_LABEL
 
-    if request.method == "POST":
-        password = request.form.get("password", "")
-        if password != UPLOAD_PASSWORD:
-            flash("Password salah. Data tidak diubah.", "error")
-            return redirect(url_for("kelola_data"))
+    # Cek apakah user sudah login
+    if not session.get("is_admin"):
+        flash("Anda harus login untuk mengakses halaman ini.", "error")
+        return redirect(url_for("login"))
 
+    if request.method == "POST":
         file_upload = request.files.get("file_excel")
         if not file_upload or file_upload.filename == "":
             flash("Pilih file Excel (.xlsx) terlebih dahulu.", "error")
@@ -696,19 +723,44 @@ def kelola_data():
         maks_riwayat=MAKS_RIWAYAT_MASTER,
     )
 
+@app.route("/kelola-data/template")
+def unduh_template():
+    """Mengirim file template Excel kosong untuk diisi pengguna."""
+    # Pastikan user sudah login
+    if not session.get("is_admin"):
+        flash("Anda harus login untuk mengunduh template.", "error")
+        return redirect(url_for("login"))
+
+    # Path ke file template
+    template_path = Path(__file__).parent / "data" / "template_batas_kewajaran.xlsx"
+    
+    if not template_path.exists():
+        flash("File template tidak ditemukan di server. Hubungi administrator.", "error")
+        return redirect(url_for("kelola_data"))
+
+    # Kirim file sebagai attachment (download)
+    return send_from_directory(
+        template_path.parent, 
+        template_path.name, 
+        as_attachment=True, 
+        download_name="Template_Batas_Kewajaran.xlsx"
+    )
+
 @app.route("/kelola-data/unduh/<nama_file>")
 def unduh_riwayat_master(nama_file):
-    # send_from_directory otomatis nolak nama_file yang aneh-aneh (mis. coba
-    # keluar folder pakai "../..") -- aman dipakai buat nerima nama dari URL.
+    if not session.get("is_admin"):
+        flash("Anda harus login untuk mengunduh file ini.", "error")
+        return redirect(url_for("login"))
+        
     return send_from_directory(RIWAYAT_MASTER_DIR, nama_file, as_attachment=True)
 
 @app.route("/kelola-data/hapus", methods=["POST"])
 def hapus_riwayat_master():
     """Hapus SATU file backup dari folder riwayat."""
-    password = request.form.get("password", "")
-    if password != UPLOAD_PASSWORD:
-        flash("Password salah. File tidak dihapus.", "error")
-        return redirect(url_for("kelola_data"))
+    # Proteksi session
+    if not session.get("is_admin"):
+        flash("Anda harus login untuk menghapus data.", "error")
+        return redirect(url_for("login"))
 
     nama_file = request.form.get("nama_file", "")
     sumber_path = (RIWAYAT_MASTER_DIR / nama_file).resolve()
@@ -736,10 +788,9 @@ def hapus_riwayat_master():
 def pulihkan_riwayat_master():
     global MASTER_DATA, DATA_BY_LABEL
 
-    password = request.form.get("password", "")
-    if password != UPLOAD_PASSWORD:
-        flash("Password salah. Tidak ada perubahan.", "error")
-        return redirect(url_for("kelola_data"))
+    if not session.get("is_admin"):
+        flash("Anda harus login untuk memulihkan data.", "error")
+        return redirect(url_for("login"))
 
     nama_file = request.form.get("nama_file", "")
     sumber_path = (RIWAYAT_MASTER_DIR / nama_file).resolve()

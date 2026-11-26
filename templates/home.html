@@ -2,14 +2,18 @@
 content %}
 <section class="hero">
   <div class="eyebrow">BPS Kota Tasikmalaya (32/78)</div>
+
+  <!-- Judul dibuat lebih seimbang: Baris 1 (CEKAS + Cek Kewajaran), Baris 2 (Prediksi Harga Komoditas) -->
   <h1 class="hero-title">
-    <span class="kata"
-      ><span class="cek c">C</span><span class="cek e">E</span
+    <span class="kata">
+      <span class="cek c">C</span><span class="cek e">E</span
       ><span class="cek k">K</span><span class="cek a">A</span
-      ><span class="cek s">S</span>:</span
-    >
+      ><span class="cek s">S</span>:
+    </span>
     <span class="kata"><span class="cek c">C</span>ek</span>
     <span class="kata">K<span class="cek e">e</span>wajaran</span>
+    <br class="hero-break" />
+    <!-- Paksa pindah baris di sini -->
     <span class="kata">dan</span>
     <span class="kata">Predi<span class="cek k">k</span>si</span>
     <span class="kata">H<span class="cek a">a</span>rga</span>
@@ -19,24 +23,24 @@ content %}
   <p class="hero-subtitle">
     Sistem informasi pendukung kegiatan Survei Sosial Ekonomi Nasional (Susenas)
     di lingkungan BPS Kota Tasikmalaya, mencakup pemeriksaan kewajaran harga,
-    referensi komoditas, dan pemantauan tren harga pasar
+    referensi komoditas, dan pemantauan tren harga pasar.
   </p>
 
   <div class="hero-stats">
     <div class="hero-stat">
-      <div class="hero-stat-num">{{ jumlah_komoditas_susenas }}</div>
+      <div class="hero-stat-num mono">{{ jumlah_komoditas_susenas }}</div>
       <div class="hero-stat-label">Komoditas Susenas</div>
     </div>
     <div class="hero-stat">
-      <div class="hero-stat-num">{{ jumlah_komoditas_prediksi }}</div>
+      <div class="hero-stat-num mono">{{ jumlah_komoditas_prediksi }}</div>
       <div class="hero-stat-label">Komoditas Terprediksi</div>
     </div>
     <div class="hero-stat">
-      <div class="hero-stat-num">1&ndash;14</div>
+      <div class="hero-stat-num mono">1&ndash;14</div>
       <div class="hero-stat-label">Hari Jangka Prediksi</div>
     </div>
     <div class="hero-stat">
-      <div class="hero-stat-num">2</div>
+      <div class="hero-stat-num mono">2</div>
       <div class="hero-stat-label">Sumber Data</div>
     </div>
   </div>
@@ -156,7 +160,7 @@ content %}
         [...teks].forEach((ch) => {
           const span = document.createElement("span");
           span.className = "gelombang";
-          span.innerHTML = ch === " " ? "&nbsp;" : ch;
+          span.textContent = ch === " " ? "\u00A0" : ch;
           frag.appendChild(span);
         });
         node.replaceWith(frag);

@@ -112,13 +112,10 @@ function pilihKomoditas(item) {
   searchInput.value = item.Nama;
   suggestionsBox.classList.add("hidden");
 
-  satuanHint.innerHTML =
-    "Satuan: <b>" +
-    item.Satuan +
-    "</b> &middot; rentang referensi " +
-    formatRupiah(item.Min) +
-    " &ndash; " +
-    formatRupiah(item.Max);
+  satuanHint.innerHTML = `
+    <div class="hint-row">Satuan: <b>${item.Satuan}</b></div>
+    <div class="hint-row">Rentang referensi ${formatRupiah(item.Min)} &ndash; ${formatRupiah(item.Max)}</div>
+  `;
 
   hargaInput.disabled = false;
   hargaInput.value = "";
@@ -127,7 +124,7 @@ function pilihKomoditas(item) {
 }
 
 function resetForm() {
-  satuanHint.textContent = "Satuan: —";
+  satuanHint.innerHTML = '<div class="hint-row">Satuan: &mdash;</div>';
   hargaInput.disabled = true;
   hargaInput.value = "";
   btnCheck.disabled = true;
@@ -183,13 +180,14 @@ function renderHasil(data) {
     " &mdash; " +
     (isOk ? "Wajar" : "Perlu Konfirmasi") +
     "</span>" +
-    "Harga dilaporkan: <b>" +
+    'Harga dilaporkan: <b class="mono">' +
     formatRupiah(data.harga) +
     "</b> / " +
     data.satuan +
     "<br>" +
     '<span class="range">Rentang wajar: ' +
-    formatRupiah(data.min) +
+    '<span class="mono">';
+  formatRupiah(data.min) +
     " – " +
     formatRupiah(data.max) +
     "</span><br>" +
@@ -251,7 +249,7 @@ function renderRiwayat() {
         "<td>" +
         escapeHtml(r.nama) +
         "</td>" +
-        '<td class="mono">' +
+        "<td>" +
         formatRupiah(r.harga) +
         "</td>" +
         '<td class="right"><span class="status-pill ' +

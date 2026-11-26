@@ -2,38 +2,26 @@
 content %}
 <section class="about-page">
   <!-- ================= HERO ================= -->
-  <div class="about-hero-card">
-    <figure class="about-hero-figure">
-      <img
-        src="{{ url_for('static', filename='images/gedung-bps-kota-tasikmalaya.jpg') }}"
-        alt="Gedung Badan Pusat Statistik Kota Tasikmalaya"
-        class="about-hero-img"
-      />
-      <div class="about-hero-accent"></div>
-      <figcaption class="about-hero-caption">
-        Gedung Badan Pusat Statistik Kota Tasikmalaya
-      </figcaption>
-    </figure>
-
+  <div class="about-hero-card about-hero-center">
     <div class="about-hero-text">
-      <span class="about-badge">Kerja Praktek · 2026</span>
-      <div class="eyebrow">Tentang</div>
-      <h1>Badan Pusat Statistik Kota Tasikmalaya</h1>
-
+      <span class="about-badge">Sistem Informasi BPS</span>
+      <h1>
+        Menyediakan Informasi Harga Komoditas yang Akurat untuk Masyarakat
+        Tasikmalaya
+      </h1>
       <p class="about-text">
-        BPS Kota Tasikmalaya adalah instansi vertikal yang bertugas
-        menyelenggarakan statistik dasar, termasuk Survei Sosial Ekonomi
-        Nasional (Susenas). Data yang dikumpulkan menjadi dasar penyusunan
-        kebijakan dan evaluasi kondisi sosial-ekonomi masyarakat.
+        <b>CEKAS</b> (Cek Kewajaran dan Prediksi Harga Komoditas) dikembangkan
+        oleh BPS Kota Tasikmalaya untuk mendukung pemantauan harga pangan yang
+        lebih modern, transparan, dan mudah diakses.
       </p>
 
       <div class="about-hero-stats">
         <div class="about-hero-stat">
-          <div class="about-hero-stat-num">216</div>
+          <div class="about-hero-stat-num">{{ jumlah_komoditas_susenas }}</div>
           <div class="about-hero-stat-label">Komoditas Susenas</div>
         </div>
         <div class="about-hero-stat">
-          <div class="about-hero-stat-num">21</div>
+          <div class="about-hero-stat-num">{{ jumlah_komoditas_prediksi }}</div>
           <div class="about-hero-stat-label">Terprediksi</div>
         </div>
         <div class="about-hero-stat">
@@ -44,7 +32,42 @@ content %}
     </div>
   </div>
 
-  <!-- ================= TENTANG WEBSITE ================= -->
+  <!-- ================= TENTANG BPS ================= -->
+  <div class="about-section">
+    <div class="about-section-head">
+      <div class="about-icon-badge hijau">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          width="20"
+          height="20"
+        >
+          <rect x="4" y="3" width="16" height="18" rx="1" />
+          <line x1="9" y1="8" x2="9" y2="8.01" />
+          <line x1="15" y1="8" x2="15" y2="8.01" />
+          <line x1="9" y1="12" x2="9" y2="12.01" />
+          <line x1="15" y1="12" x2="15" y2="12.01" />
+          <path d="M10 21v-4h4v4" />
+        </svg>
+      </div>
+      <div>
+        <h2 class="about-subheading">Badan Pusat Statistik Kota Tasikmalaya</h2>
+      </div>
+    </div>
+
+    <p class="about-text">
+      BPS Kota Tasikmalaya adalah instansi vertikal yang bertugas
+      menyelenggarakan statistik dasar, termasuk Survei Sosial Ekonomi Nasional
+      (Susenas). Data yang dikumpulkan menjadi dasar penyusunan kebijakan dan
+      evaluasi kondisi sosial-ekonomi masyarakat.
+    </p>
+  </div>
+
+  <!-- ================= SEKILAS CEKAS ================= -->
   <div class="about-section">
     <div class="about-section-head">
       <div class="about-icon-badge biru">
@@ -63,25 +86,22 @@ content %}
           <circle cx="12" cy="7.7" r="1" fill="currentColor" stroke="none" />
         </svg>
       </div>
-      <h2 class="about-subheading">Tentang Website Ini</h2>
+      <h2 class="about-subheading">Sekilas tentang CEKAS</h2>
     </div>
 
     <p class="about-text">
-      <b>CEKAS</b> (Cek Kewajaran dan Prediksi Harga Komoditas) dikembangkan
-      sebagai bagian dari kegiatan kerja praktik di BPS Kota Tasikmalaya.
-      Website ini membantu petugas lapangan memeriksa kewajaran harga hasil
-      wawancara Susenas dengan cepat serta membandingkannya terhadap batas harga
-      referensi BPS.
+      <b>CEKAS</b> adalah sistem informasi yang dirancang untuk membantu petugas
+      lapangan BPS memeriksa kewajaran harga hasil wawancara Survei Sosial
+      Ekonomi Nasional (Susenas). Sistem ini membandingkan harga temuan di
+      lapangan secara otomatis terhadap batas harga referensi BPS.
     </p>
-
     <p class="about-text">
-      Selain itu, CEKAS juga menyediakan fitur prediksi harga komoditas beberapa
-      hari ke depan berdasarkan data historis harga pasar harian dari
-      <b>PIHPS</b> (Pusat Informasi Harga Pangan Strategis), untuk mendukung
-      analisis dan pemantauan tren harga.
+      Selain itu, CEKAS dilengkapi dengan fitur prediksi harga komoditas
+      beberapa hari ke depan. Prediksi ini diolah berdasarkan data historis
+      harga pasar harian dari <b>PIHPS</b> (Pusat Informasi Harga Pangan
+      Strategis) untuk mendukung analisis tren harga pangan di masyarakat.
     </p>
 
-    <!-- Fitur utama dalam kartu kecil -->
     <div class="about-features">
       <div class="about-feature">
         <div class="about-feature-icon biru">
@@ -99,10 +119,10 @@ content %}
             <path d="M8 12.5l2.5 2.5 5.5-5.5" />
           </svg>
         </div>
-        <div class="about-feature-title">Cek Kewajaran</div>
+        <div class="about-feature-title">Cek Kewajaran Otomatis</div>
         <div class="about-feature-desc">
-          Bandingkan harga wawancara terhadap rentang referensi BPS secara
-          otomatis.
+          Bandingkan harga wawancara terhadap rentang referensi BPS secara cepat
+          dan akurat.
         </div>
       </div>
 
@@ -127,7 +147,8 @@ content %}
         </div>
         <div class="about-feature-title">Referensi Harga</div>
         <div class="about-feature-desc">
-          Daftar komoditas Susenas lengkap dengan satuan dan batas harga.
+          Daftar komoditas Susenas lengkap dengan satuan dan batas harga
+          minimum-maksimum.
         </div>
       </div>
 
@@ -147,15 +168,15 @@ content %}
             <polyline points="15 7 21 7 21 13" />
           </svg>
         </div>
-        <div class="about-feature-title">Prediksi Harga</div>
+        <div class="about-feature-title">Prediksi Harga (SARIMA)</div>
         <div class="about-feature-desc">
-          Prakiraan harga 1&ndash;14 hari ke depan dengan model SARIMA.
+          Prakiraan harga 1&ndash;14 hari ke depan menggunakan metode peramalan
+          deret waktu <i>Seasonal ARIMA</i>.
         </div>
       </div>
     </div>
   </div>
 
-  <!-- ================= KONTAK ================= -->
   <!-- ================= KONTAK ================= -->
   <div class="about-section">
     <div class="about-section-head">
@@ -178,7 +199,6 @@ content %}
     </div>
 
     <div class="about-contact-grid">
-      <!-- Kolom kiri: alamat + ikon -->
       <div class="about-contact-info">
         <p class="about-text">
           Jl. Sukarindik No.71, Sukarindik,<br />
@@ -192,6 +212,7 @@ content %}
             target="_blank"
             rel="noopener"
             title="Website BPS Kota Tasikmalaya"
+            aria-label="Website BPS Kota Tasikmalaya"
           >
             <svg
               viewBox="0 0 24 24"
@@ -213,6 +234,7 @@ content %}
             target="_blank"
             rel="noopener"
             title="Instagram BPS Kota Tasikmalaya"
+            aria-label="Instagram BPS Kota Tasikmalaya"
           >
             <svg
               viewBox="0 0 24 24"
@@ -230,20 +252,18 @@ content %}
         </div>
       </div>
 
-      <!-- Kolom kanan: peta + caption -->
       <div class="about-map">
         <iframe
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.458437679702!2d108.19566367357193!3d-7.302280471784206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f50deb778e577%3A0x7694babae5220c80!2sBadan%20Pusat%20Statistik%20Kota%20Tasikmalaya!5e0!3m2!1sen!2sid!4v1790747181571!5m2!1sen!2sid"
           width="100%"
           height="240"
           style="border: 0"
-          allowfullscreen=""
+          allowfullscreen
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
           title="Lokasi BPS Kota Tasikmalaya"
         ></iframe>
 
-        <!-- Caption kecil di bawah peta -->
         <div class="about-map-caption">
           <svg
             viewBox="0 0 24 24"

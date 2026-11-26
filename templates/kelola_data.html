@@ -1,26 +1,32 @@
 {% extends "base.html" %} {% block title %}Kelola Data{% endblock %} {% block
 content %}
 <section class="card about-card">
-  <a
-    href="{{ url_for('komoditas') }}"
-    class="link-back"
-    title="Kembali ke Referensi Harga"
-    aria-label="Kembali ke Referensi Harga"
-  >
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2.2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
+  <!-- Tombol Logout di Kanan Atas -->
+  <div style="display: flex; justify-content: flex-end; margin-bottom: 20px">
+    <a
+      href="{{ url_for('logout') }}"
+      class="btn-logout-admin"
+      title="Keluar dari Halaman Admin"
     >
-      <path d="M19 12H5" />
-      <path d="M12 19l-7-7 7-7" />
-    </svg>
-  </a>
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        style="width: 16px; height: 16px; margin-right: 6px"
+      >
+        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+        <polyline points="16 17 21 12 16 7"></polyline>
+        <line x1="21" y1="12" x2="9" y2="12"></line>
+      </svg>
+      Keluar Akun
+    </a>
+  </div>
+
   <div class="eyebrow">Kelola Data</div>
-  <h1>Perbarui Data Batas Kewajaran Harga</h1>
+  <h1>Pembaruan Data Batas Kewajaran Harga</h1>
 
   <p class="about-text">
     Halaman ini untuk memperbarui data batas kewajaran harga Susenas yang
@@ -52,7 +58,7 @@ content %}
       </svg>
     </div>
     <div class="versi-card-body">
-      <div class="versi-card-label">Versi Aktif</div>
+      <div class="versi-card-label">Versi Aktif Saat Ini</div>
       <div class="versi-card-name">{{ versi_aktif.label }}</div>
       <div class="versi-card-meta">
         {{ jumlah_komoditas }} komoditas {% if versi_aktif.diperbarui %}
@@ -61,97 +67,36 @@ content %}
     </div>
   </div>
 
-  <form method="post" enctype="multipart/form-data">
-    <label for="label_versi">
-      <svg
-        class="label-icon"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path
-          d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
-        />
-      </svg>
-      Nama Versi Data
-    </label>
-    <input
-      type="text"
-      id="label_versi"
-      name="label_versi"
-      placeholder="Contoh: Susenas 2027"
-      required
-    />
-    <p class="hint" style="margin-top: 6px">
-      Dipakai sebagai penanda di riwayat, misalnya &ldquo;Susenas Maret
-      2027&rdquo;.
-    </p>
+  <!-- FORM UNGGAH BARU -->
+  <div
+    class="form-container"
+    style="
+      background: #fafbfa;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 32px;
+    "
+  >
+    <!-- Header Form & Tombol Unduh Template -->
+    <div
+      style="
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+        gap: 12px;
+      "
+    >
+      <h3 style="margin: 0; font-family: var(--font-heading); font-size: 16px">
+        Unggah Data Baru
+      </h3>
 
-    <label for="file_excel" style="margin-top: 16px">
-      <svg
-        class="label-icon"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-        <polyline points="14 2 14 8 20 8" />
-        <line x1="9" y1="13" x2="15" y2="13" />
-        <line x1="9" y1="17" x2="15" y2="17" />
-      </svg>
-      File Excel Batas Kewajaran (.xlsx)
-    </label>
-    <input
-      type="file"
-      id="file_excel"
-      name="file_excel"
-      accept=".xlsx"
-      required
-    />
-
-    <p class="hint peringatan-unggah">
-      &#9888; Data yang aktif sekarang akan <b>digantikan</b> setelah file baru
-      lolos pengecekan.
-    </p>
-    <p class="hint peringatan-unggah">
-      Versi lama otomatis disimpan ke <b>Riwayat Data Sebelumnya</b>, dan tetap
-      bisa dilihat di halaman Referensi Harga.
-    </p>
-
-    <label for="password" style="margin-top: 16px">
-      <svg
-        class="label-icon"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
-        <path d="M7 11V7a5 5 0 0 1 10 0v4" />
-      </svg>
-      Kata Sandi Petugas
-    </label>
-    <div class="password-wrap">
-      <input
-        type="password"
-        id="password"
-        name="password"
-        placeholder="Masukkan kata sandi"
-        required
-      />
-      <button
-        type="button"
-        class="toggle-password"
-        id="togglePassword"
-        aria-label="Tampilkan kata sandi"
+      <a
+        href="{{ url_for('unduh_template') }}"
+        class="btn-unduh-template"
+        title="Unduh file Excel kosong untuk diisi data batas kewajaran baru"
       >
         <svg
           viewBox="0 0 24 24"
@@ -160,92 +105,179 @@ content %}
           stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"
+          style="width: 16px; height: 16px; margin-right: 6px; flex-shrink: 0"
         >
-          <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
-          <circle cx="12" cy="12" r="3" />
-          <line class="eye-slash" x1="2" y1="2" x2="22" y2="22" />
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
         </svg>
-      </button>
+        Unduh Format Excel
+      </a>
     </div>
 
-    <button class="btn-check" type="submit" style="margin-top: 22px">
-      <svg
-        class="btn-icon"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2.2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
-        <path d="M12 16V4M6 10l6-6 6 6M4 20h16" />
-      </svg>
-      Unggah &amp; Perbarui Data
-    </button>
-  </form>
+    <!-- Form Utama -->
+    <form
+      method="post"
+      enctype="multipart/form-data"
+      style="display: flex; flex-direction: column; gap: 16px"
+    >
+      <div>
+        <label for="label_versi">
+          <svg
+            class="label-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"
+            />
+          </svg>
+          Nama Versi Data
+        </label>
+        <input
+          type="text"
+          id="label_versi"
+          name="label_versi"
+          placeholder="Contoh: Susenas Maret 2027"
+          required
+        />
+        <p class="hint" style="margin-top: 4px">
+          Digunakan sebagai penanda pada riwayat.
+        </p>
+      </div>
 
-  <p class="about-text" style="margin-top: 18px; font-size: 13px">
-    File akan divalidasi terlebih dahulu. Jika formatnya tidak sesuai atau tidak
-    ada komoditas valid, data lama tidak akan berubah.
-  </p>
+      <div>
+        <label for="file_excel">
+          <svg
+            class="label-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path
+              d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+            />
+            <polyline points="14 2 14 8 20 8" />
+            <line x1="9" y1="13" x2="15" y2="13" />
+            <line x1="9" y1="17" x2="15" y2="17" />
+          </svg>
+          File Excel Batas Kewajaran (.xlsx)
+        </label>
+        <input
+          type="file"
+          id="file_excel"
+          name="file_excel"
+          accept=".xlsx"
+          required
+        />
+        <p class="hint peringatan-unggah" style="color: var(--alert)">
+          &#9888; Data aktif akan digantikan. Versi lama otomatis diarsipkan ke
+          Riwayat.
+        </p>
+      </div>
+
+      <div style="margin-top: 8px">
+        <button
+          class="btn-check"
+          type="submit"
+          style="width: auto; padding: 12px 32px"
+        >
+          <svg
+            class="btn-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 16V4M6 10l6-6 6 6M4 20h16" />
+          </svg>
+          Unggah &amp; Aktifkan Data
+        </button>
+      </div>
+    </form>
+  </div>
+  <!-- <-- PENUTUP FORM-CONTAINER YANG BENAR DI SINI -->
 
   <div class="about-divider"></div>
 
   <h2 class="about-subheading">Riwayat Data Sebelumnya</h2>
   <p class="about-text">
     Setiap kali ada unggahan atau pemulihan baru, versi yang sedang aktif
-    otomatis diarsipkan ke sini sebelum ditimpa. Versi lama tetap bisa dilihat,
-    diunduh, atau dipulihkan kembali. Maksimal
+    otomatis diarsipkan ke sini sebelum ditimpa. Maksimal
     <b>{{ maks_riwayat }} versi terbaru</b> yang disimpan.
   </p>
 
+  <!-- RIWAYAT BERBENTUK CARD (TANPA TOMBOL UNDUH) -->
   {% if riwayat %}
-  <div class="table-wrap">
-    <table class="k-table riwayat-table">
-      <thead>
-        <tr>
-          <th>Nama Versi</th>
-          <th>Waktu Diarsipkan</th>
-          <th>Ukuran</th>
-          <th class="right">Aksi</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for item in riwayat %}
-        <tr>
-          <td data-label="Nama Versi"><b>{{ item.label }}</b></td>
-          <td data-label="Waktu Diarsipkan">{{ item.waktu }}</td>
-          <td class="mono" data-label="Ukuran">{{ item.ukuran_kb }} KB</td>
-          <td class="right" data-label="Aksi">
-            <div class="aksi-group">
-              <a
-                class="btn-aksi"
-                href="{{ url_for('unduh_riwayat_master', nama_file=item.nama_file) }}"
-              >
-                Unduh
-              </a>
-              <button
-                type="button"
-                class="btn-aksi btn-aksi-pulihkan link-restore"
-                data-nama-file="{{ item.nama_file }}"
-                data-label="{{ item.label }}"
-              >
-                Pulihkan
-              </button>
-              <button
-                type="button"
-                class="btn-aksi btn-aksi-hapus link-hapus"
-                data-nama-file="{{ item.nama_file }}"
-                data-label="{{ item.label }}"
-              >
-                Hapus
-              </button>
-            </div>
-          </td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
+  <div class="riwayat-grid">
+    {% for item in riwayat %}
+    <div class="riwayat-card">
+      <div class="riwayat-info">
+        <div class="riwayat-title">{{ item.label }}</div>
+        <div class="riwayat-meta">
+          <span>Diarsipkan: {{ item.waktu }}</span>
+          <span>&middot;</span>
+          <span>Ukuran: {{ item.ukuran_kb }} KB</span>
+        </div>
+      </div>
+      <div class="riwayat-aksi">
+        <!-- Tombol Unduh sudah dihapus -->
+        <button
+          type="button"
+          class="btn-aksi btn-aksi-pulihkan link-restore"
+          data-nama-file="{{ item.nama_file }}"
+          data-label="{{ item.label }}"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="width: 14px; height: 14px; margin-right: 4px"
+          >
+            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+          Pulihkan
+        </button>
+        <button
+          type="button"
+          class="btn-aksi btn-aksi-hapus link-hapus"
+          data-nama-file="{{ item.nama_file }}"
+          data-label="{{ item.label }}"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="width: 14px; height: 14px; margin-right: 4px"
+          >
+            <polyline points="3 6 5 6 21 6" />
+            <path
+              d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
+            />
+            <line x1="10" y1="11" x2="10" y2="17" />
+            <line x1="14" y1="11" x2="14" y2="17" />
+          </svg>
+          Hapus
+        </button>
+      </div>
+    </div>
+    {% endfor %}
   </div>
   {% else %}
   <p class="hint">
@@ -254,9 +286,7 @@ content %}
   </p>
   {% endif %}
 
-  <!-- Form tersembunyi buat proses "Pulihkan": diisi & di-submit lewat JS
-       (lihat pulihkanRiwayat di bawah), biar petugas gak perlu ngetik ulang
-       kata sandi di tiap baris riwayat -- cukup lewat satu prompt konfirmasi. -->
+  <!-- Form tersembunyi untuk aksi -->
   <form
     id="form-pulihkan"
     method="post"
@@ -264,7 +294,6 @@ content %}
     style="display: none"
   >
     <input type="hidden" name="nama_file" id="pulihkan-nama-file" />
-    <input type="hidden" name="password" id="pulihkan-password" />
   </form>
 
   <form
@@ -274,69 +303,107 @@ content %}
     style="display: none"
   >
     <input type="hidden" name="nama_file" id="hapus-nama-file" />
-    <input type="hidden" name="password" id="hapus-password" />
   </form>
+
+  <!-- Modal Konfirmasi Kustom -->
+  <div id="modal-konfirmasi" class="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-icon" id="modal-icon">
+        <!-- Ikon akan diisi oleh JS -->
+      </div>
+      <h3 class="modal-title" id="modal-title">Konfirmasi</h3>
+      <p class="modal-text" id="modal-text">Apakah Anda yakin?</p>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-modal-cancel" id="btn-modal-cancel">
+          Batal
+        </button>
+        <button type="button" class="btn-modal-confirm" id="btn-modal-confirm">
+          Ya, Lanjutkan
+        </button>
+      </div>
+    </div>
+  </div>
 </section>
 
 <script>
-  function pulihkanRiwayat(namaFile, labelVersi) {
-    const pass = prompt(
-      "Masukkan kata sandi petugas untuk memulihkan versi ini:",
-    );
-    if (pass === null) return; // batal
+  // --- Logika Modal Kustom ---
+  const modal = document.getElementById("modal-konfirmasi");
+  const modalTitle = document.getElementById("modal-title");
+  const modalText = document.getElementById("modal-text");
+  const modalIcon = document.getElementById("modal-icon");
+  const btnCancel = document.getElementById("btn-modal-cancel");
+  const btnConfirm = document.getElementById("btn-modal-confirm");
 
-    const yakin = confirm(
-      'Yakin mau pulihkan ke versi "' +
-        labelVersi +
-        '"? Data yang aktif sekarang otomatis diarsipkan dulu.',
-    );
-    if (!yakin) return;
+  let aksiSelanjutnya = null;
 
-    document.getElementById("pulihkan-nama-file").value = namaFile;
-    document.getElementById("pulihkan-password").value = pass;
-    document.getElementById("form-pulihkan").submit();
+  function bukaModal(jenis, judul, pesan, callback) {
+    modalTitle.textContent = judul;
+    modalText.innerHTML = pesan;
+
+    if (jenis === "pulihkan") {
+      modalIcon.className = "modal-icon pulihkan";
+      modalIcon.innerHTML =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>';
+      btnConfirm.className = "btn-modal-confirm";
+      btnConfirm.textContent = "Ya, Pulihkan";
+    } else if (jenis === "hapus") {
+      modalIcon.className = "modal-icon hapus";
+      modalIcon.innerHTML =
+        '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg>';
+      btnConfirm.className = "btn-modal-confirm danger";
+      btnConfirm.textContent = "Ya, Hapus";
+    }
+
+    aksiSelanjutnya = callback;
+    modal.classList.add("show");
   }
 
-  // Ambil nama file & label dari data-attribute (bukan dari string yang
-  // disuntik langsung ke JS lewat onclick="...") -- lebih aman, gak
-  // kebentur masalah tanda kutip apa pun yang ada di nama versinya.
+  function tutupModal() {
+    modal.classList.remove("show");
+    aksiSelanjutnya = null;
+  }
+
+  btnCancel.addEventListener("click", tutupModal);
+  btnConfirm.addEventListener("click", () => {
+    if (aksiSelanjutnya) aksiSelanjutnya();
+    tutupModal();
+  });
+
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) tutupModal();
+  });
+
+  // --- Fungsi Aksi Riwayat ---
+  function pulihkanRiwayat(namaFile, labelVersi) {
+    bukaModal(
+      "pulihkan",
+      "Pulihkan Versi Data",
+      `Yakin mau memulihkan ke versi <b>"${labelVersi}"</b>? Data yang aktif sekarang otomatis diarsipkan dulu.`,
+      () => {
+        document.getElementById("pulihkan-nama-file").value = namaFile;
+        document.getElementById("form-pulihkan").submit();
+      },
+    );
+  }
+
+  function hapusRiwayat(namaFile, labelVersi) {
+    bukaModal(
+      "hapus",
+      "Hapus Riwayat Permanen",
+      `Yakin mau <b>HAPUS PERMANEN</b> versi <b>"${labelVersi}"</b>? Tindakan ini tidak bisa dibatalkan.`,
+      () => {
+        document.getElementById("hapus-nama-file").value = namaFile;
+        document.getElementById("form-hapus").submit();
+      },
+    );
+  }
+
   document.querySelectorAll(".link-restore").forEach((tombol) => {
     tombol.addEventListener("click", () => {
       pulihkanRiwayat(tombol.dataset.namaFile, tombol.dataset.label);
     });
   });
-
-  // Tombol "mata" buat lihat/sembunyiin isi ketikan kata sandi.
-  const togglePassword = document.getElementById("togglePassword");
-  const inputPassword = document.getElementById("password");
-
-  togglePassword.addEventListener("click", () => {
-    const sedangTersembunyi = inputPassword.type === "password";
-    inputPassword.type = sedangTersembunyi ? "text" : "password";
-    togglePassword.classList.toggle("is-visible", sedangTersembunyi);
-    togglePassword.setAttribute(
-      "aria-label",
-      sedangTersembunyi ? "Sembunyikan kata sandi" : "Tampilkan kata sandi",
-    );
-  });
-  // Tombol Hapus riwayat
-  function hapusRiwayat(namaFile, labelVersi) {
-    const pass = prompt(
-      'Masukkan kata sandi petugas untuk MENGHAPUS versi "' + labelVersi + '":',
-    );
-    if (pass === null) return;
-
-    const yakin = confirm(
-      'Yakin mau HAPUS PERMANEN versi "' +
-        labelVersi +
-        '"? Tindakan ini tidak bisa dibatalkan.',
-    );
-    if (!yakin) return;
-
-    document.getElementById("hapus-nama-file").value = namaFile;
-    document.getElementById("hapus-password").value = pass;
-    document.getElementById("form-hapus").submit();
-  }
 
   document.querySelectorAll(".link-hapus").forEach((tombol) => {
     tombol.addEventListener("click", () => {

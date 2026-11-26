@@ -7,8 +7,9 @@
       {% block title %}Alat Bantu Harga Komoditas{% endblock %} — Susenas
     </title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Sora:wght@600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link
@@ -21,8 +22,8 @@
       <a href="{{ url_for('home') }}" class="nav-brand">
         <span class="logo-badge">
           <img
-            src="{{ url_for('static', filename='images/logo-bps.png') }}"
-            alt="Logo Instansi"
+            src="{{ url_for('static', filename='images/logo-cekas.png') }}"
+            alt="Logo CEKAS"
             onerror="this.parentElement.style.display = 'none'"
           />
         </span>
@@ -73,20 +74,21 @@
     </nav>
 
     <div class="nav-overlay" id="navOverlay"></div>
-    <div class="page-content">{% block content %}{% endblock %}</div>
+    <div class="page-content">
+      <div class="page-container">{% block content %}{% endblock %}</div>
+    </div>
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <span>
-          &copy; 2026 — Dibuat sebagai bagian dari Kerja Praktek di BPS Kota
-          Tasikmalaya
-        </span>
+        <span
+          >&copy; 2026 Badan Pusat Statistik Kota Tasikmalaya. All Rights
+          Reserved.</span
+        >
       </div>
     </footer>
 
     <script>
-      // Toggle panel navigasi (geser dari samping) -- cuma aktif kepakai
-      // pas .nav-toggle keliatan (lihat @media di style.css, breakpoint HP).
+      // Mengatur panel navigasi pada tampilan perangkat seluler
       (function () {
         var toggle = document.getElementById("navToggle");
         var overlay = document.getElementById("navOverlay");

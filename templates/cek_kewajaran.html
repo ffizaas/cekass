@@ -1,54 +1,122 @@
 {% extends "base.html" %} {% block title %}Cek Kewajaran Harga{% endblock %} {%
 block content %}
 <div class="app-shell">
+  <!-- Header -->
   <div class="app-top">
     <div class="app-top-left">
-      <div class="eyebrow" style="color: rgba(255, 255, 255, 0.75)"></div>
-      <h1 style="color: #fff">Cek Kewajaran Harga</h1>
+      <div
+        class="eyebrow"
+        style="color: rgba(255, 255, 255, 0.8); letter-spacing: 0.1em"
+      >
+        BPS KOTA TASIKMALAYA (32/78)
+      </div>
+      <h1 style="color: #fff; font-weight: 800; letter-spacing: -0.5px">
+        CEKAS
+      </h1>
+      <p
+        style="
+          color: rgba(255, 255, 255, 0.9);
+          font-size: 14px;
+          margin-top: 4px;
+        "
+      >
+        Cek Kewajaran Harga
+      </p>
     </div>
     <div class="app-top-right">
-      SUMBER: <b>SUSENAS</b><br />PERIODE: <b>MARET</b>
+      <div
+        style="
+          background: rgba(255, 255, 255, 0.15);
+          padding: 10px 18px;
+          border-radius: 8px;
+          backdrop-filter: blur(4px);
+          white-space: nowrap;
+          display: inline-block;
+        "
+      >
+        SUMBER: <b>SUSENAS (SURVEI SOSIAL EKONOMI NASIONAL)</b><br />PERIODE:
+        <b>MARET</b>
+      </div>
     </div>
   </div>
 
+  <!-- Main Grid -->
   <div class="grid">
+    <!-- Kolom Kiri: Form -->
     <div class="form-col">
-      <div class="card-title">Entri Harga Hasil Wawancara</div>
+      <div class="section-title">Entri Harga Hasil Wawancara</div>
 
-      <label for="search">Komoditas</label>
-      <div class="search-wrap">
-        <input
-          type="text"
-          id="search"
-          placeholder="Ketik nama komoditas... misal: beras, cabe, listrik"
-          autocomplete="off"
-        />
-        <div id="suggestions" class="suggestions hidden"></div>
+      <div class="field">
+        <label for="search">Komoditas</label>
+        <div class="search-wrap">
+          <input
+            type="text"
+            id="search"
+            placeholder="Ketik nama komoditas... (misal: beras, cabe)"
+            autocomplete="off"
+          />
+          <div id="suggestions" class="suggestions hidden"></div>
+        </div>
+        <div class="hint" id="satuan-hint">Satuan: &mdash;</div>
       </div>
-      <div class="hint" id="satuan-hint">Satuan: &mdash;</div>
 
-      <label for="harga">Harga Dilaporkan Responden (Rp)</label>
-      <input
-        type="text"
-        id="harga"
-        class="price-input"
-        placeholder="0"
-        inputmode="numeric"
-        disabled
-      />
+      <div class="field">
+        <label for="harga">Harga Dilaporkan Responden (Rp)</label>
+        <div class="input-group">
+          <span class="input-prefix">Rp</span>
+          <input
+            type="text"
+            id="harga"
+            class="price-input"
+            placeholder="0"
+            inputmode="numeric"
+            disabled
+          />
+        </div>
+      </div>
 
       <button class="btn-check" id="btn-check" disabled>
+        <svg
+          class="btn-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
         Periksa Kewajaran Harga
       </button>
     </div>
 
-    <div>
+    <!-- Kolom Kanan: Hasil & Statistik -->
+    <div class="result-col">
       <div class="result-zone" id="result-zone">
         <div class="result-empty">
-          Belum ada pemeriksaan &mdash; cari komoditas dan masukkan harga di
+          <svg
+            width="48"
+            height="48"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#9aa7ae"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            style="margin-bottom: 12px; opacity: 0.6"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <br />
+          Belum ada pemeriksaan.<br />Cari komoditas dan masukkan harga di
           sebelah kiri.
         </div>
       </div>
+
+      <!-- Statistik Tally -->
       <div class="tally">
         <div class="tally-box">
           <div class="tally-num" id="tally-total">0</div>
@@ -66,33 +134,61 @@ block content %}
     </div>
   </div>
 
-  <div class="ledger-head">
-    <div class="card-title">Riwayat Sesi Ini</div>
-    <div class="ledger-head-actions">
-      <button class="btn-export" id="btn-export" disabled>Unduh Excel</button>
-      <button class="btn-reset" id="btn-reset">Kosongkan Riwayat</button>
+  <!-- Riwayat Section -->
+  <div class="ledger-section">
+    <div class="ledger-head">
+      <div class="card-title">Riwayat Sesi Ini</div>
+      <div class="ledger-head-actions">
+        <button class="btn-export" id="btn-export" disabled>
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Unduh Excel
+        </button>
+
+        <button
+          class="btn-reset icon-only"
+          id="btn-reset"
+          title="Kosongkan Riwayat"
+          aria-label="Kosongkan Riwayat"
+        >
+          🗑️
+        </button>
+      </div>
+    </div>
+    <div class="ledger-scroll">
+      <table class="k-table">
+        <thead>
+          <tr>
+            <th>Komoditas</th>
+            <th>Harga</th>
+            <th class="right">Status</th>
+          </tr>
+        </thead>
+        <tbody id="ledger-body">
+          <!-- Data dari JS akan masuk ke sini -->
+        </tbody>
+      </table>
+      <div
+        class="k-empty"
+        id="ledger-empty"
+        style="padding: 32px 20px; font-style: italic"
+      >
+        Belum ada riwayat pemeriksaan pada sesi ini.
+      </div>
     </div>
   </div>
-  <div class="ledger-scroll">
-    <table class="k-table">
-      <thead>
-        <tr>
-          <th>Komoditas</th>
-          <th>Harga</th>
-          <th class="right">Status</th>
-        </tr>
-      </thead>
-      <tbody id="ledger-body"></tbody>
-    </table>
-    <div class="k-empty" id="ledger-empty">Rekap masih kosong.</div>
-  </div>
-  <p class="about-text" style="margin-top: 14px">
-    Riwayat di atas disimpan secara lokal pada peramban (browser) ini dan akan
-    tetap tersedia meskipun pengguna berpindah menu atau memuat ulang (refresh)
-    halaman. Riwayat akan terhapus apabila tombol &ldquo;Kosongkan
-    Riwayat&rdquo; ditekan atau data peramban dibersihkan. Data tersebut tidak
-    dikirim maupun disimpan ke server.
-  </p>
 </div>
 {% endblock %} {% block scripts %}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
