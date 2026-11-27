@@ -7,22 +7,26 @@ Cara jalanin (lokal):
 Lalu buka http://127.0.0.1:5000 di browser.
 """
 import hashlib
+from io import BytesIO
 
-# Baca konfigurasi dari file .env (kalau ada) SEBELUM import apapun yang
-# butuh environment variable. File .env TIDAK di-commit ke Git (lihat
-# .gitignore) -- isinya password & secret key yang sensitif.
 from dotenv import load_dotenv
-
 load_dotenv()
 
 import json
 import os
+import requests
 import shutil
 import datetime
 import threading
 from pathlib import Path
-from flask import Flask, render_template, jsonify, request, redirect, url_for, flash, send_from_directory, session
 
+from flask import (
+    Flask, render_template, jsonify, request,
+    redirect, url_for, flash, send_from_directory,
+    send_file, session
+)
+
+import storage
 from satuan import tentukan_satuan
 from import_master_data import baca_master_data_dari_excel
 
@@ -79,79 +83,237 @@ RIWAYAT_META_PATH = Path(__file__).parent / "data" / "riwayat_master_meta.json"
 
 
 def _muat_versi_aktif():
-    if VERSI_AKTIF_PATH.exists():
+    if os.environ.get("VERCEL") == "1":
+        try:
+            isi = storage.download_file("master/versi_aktif.json")
+            return json.loads(isi.decode("utf-8"))
+        except requests.exceptions.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                pass
+            else:
+                raise
+        except Exception:
+            pass
+
+    elif VERSI_AKTIF_PATH.exists():
         try:
             return json.loads(VERSI_AKTIF_PATH.read_text(encoding="utf-8"))
         except Exception:
             pass
+
     return {"label": "Belum diberi nama versi", "diperbarui": None}
 
 
 def _simpan_versi_aktif(label):
-    VERSI_AKTIF_PATH.write_text(
-        json.dumps(
-            {
-                "label": label,
-                "diperbarui": datetime.datetime.now().strftime("%d-%m-%Y %H:%M:%S"),
-            },
-            ensure_ascii=False,
-        ),
-        encoding="utf-8",
-    )
+    isi = json.dumps(
+        {
+            "label": label,
+            "diperbarui": datetime.datetime.now().strftime("%d-%m-%Y %H:%M:%S"),
+        },
+        ensure_ascii=False,
+    ).encode("utf-8")
+
+    if os.environ.get("VERCEL") == "1":
+        storage.upload_file(
+            "master/versi_aktif.json",
+            isi,
+            "application/json"
+        )
+    else:
+        VERSI_AKTIF_PATH.write_text(
+            isi.decode("utf-8"),
+            encoding="utf-8"
+        )
 
 
 def _muat_meta_riwayat():
+    if os.environ.get("VERCEL") == "1":
+        try:
+            isi = storage.download_file("master/riwayat_master_meta.json")
+            return json.loads(isi.decode("utf-8"))
+        except requests.exceptions.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                return []
+            raise
+
     if RIWAYAT_META_PATH.exists():
         try:
             return json.loads(RIWAYAT_META_PATH.read_text(encoding="utf-8"))
         except Exception:
             pass
+
     return []
 
 
 def _catat_meta_riwayat(nama_file, label):
     daftar = _muat_meta_riwayat()
-    daftar.append({"nama_file": nama_file, "label": label or "Tanpa nama"})
-    # Buang entri yang file-nya udah gak ada (misal abis kehapus otomatis
-    # karena kena batas MAKS_RIWAYAT_MASTER) biar meta gak numpuk sampah.
-    daftar = [d for d in daftar if (RIWAYAT_MASTER_DIR / d["nama_file"]).exists()]
-    RIWAYAT_META_PATH.write_text(json.dumps(daftar, ensure_ascii=False), encoding="utf-8")
+    daftar.append({
+        "nama_file": nama_file,
+        "label": label or "Tanpa nama"
+    })
 
+    if os.environ.get("VERCEL") == "1":
+        isi = json.dumps(daftar, ensure_ascii=False).encode("utf-8")
+        storage.upload_file(
+            "master/riwayat_master_meta.json",
+            isi,
+            "application/json"
+        )
+    else:
+        daftar = [
+            d for d in daftar
+            if (RIWAYAT_MASTER_DIR / d["nama_file"]).exists()
+        ]
+        RIWAYAT_META_PATH.write_text(
+            json.dumps(daftar, ensure_ascii=False),
+            encoding="utf-8"
+        )
 
 def _backup_master_xlsx(label=None):
-    """Salin file Excel batas kewajaran yang LAGI AKTIF ke folder riwayat,
-    dengan nama ber-timestamp + catat labelnya, SEBELUM ditimpa data baru.
-    Dipanggil di awal proses upload/pulihkan, jadi versi sebelumnya selalu
-    ke-arsip dulu (lengkap sama nama versinya, kalau ada)."""
-    if not MASTER_XLSX_PATH.exists():
-        return
-    RIWAYAT_MASTER_DIR.mkdir(parents=True, exist_ok=True)
-    stempel = datetime.datetime.now().strftime("%Y-%m-%d_%H%M%S")
-    nama_file = f"master_data_{stempel}.xlsx"
-    shutil.copy2(MASTER_XLSX_PATH, RIWAYAT_MASTER_DIR / nama_file)
+    """Mencadangkan file Excel aktif sebelum diganti."""
 
-    # Buang cadangan paling lama kalau udah lebih dari batas maksimal.
-    semua = sorted(RIWAYAT_MASTER_DIR.glob("*.xlsx"), key=lambda p: p.stat().st_mtime)
-    for f in semua[:-MAKS_RIWAYAT_MASTER]:
-        f.unlink(missing_ok=True)
+    if os.environ.get("VERCEL") == "1":
+        try:
+            isi = storage.download_file(
+                "master/RH_KABU__SUSENAS_MARET_.xlsx"
+            )
+        except requests.exceptions.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                return
+            raise
 
-    _catat_meta_riwayat(nama_file, label)
+        stempel = datetime.datetime.now().strftime("%Y-%m-%d_%H%M%S")
+        nama_file = f"master_data_{stempel}.xlsx"
+        path_riwayat = f"master/riwayat/{nama_file}"
+
+        storage.upload_file(
+            path_riwayat,
+            isi,
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+        )
+
+        # Batasi jumlah riwayat menjadi 20 file terbaru.
+        semua = storage.list_files("master/riwayat")
+        semua = [
+            f for f in semua
+            if f.get("name", "").endswith(".xlsx")
+        ]
+
+        semua.sort(
+            key=lambda f: f.get("created_at") or f.get("updated_at") or "",
+            reverse=True
+        )
+
+        for file_lama in semua[MAKS_RIWAYAT_MASTER:]:
+            storage.delete_file(
+                f"master/riwayat/{file_lama['name']}"
+            )
+
+        _catat_meta_riwayat(nama_file, label)
+
+        # Sinkronkan metadata dengan file yang masih tersedia.
+        nama_valid = {
+            f["name"] for f in semua[:MAKS_RIWAYAT_MASTER]
+        }
+        daftar = [
+            d for d in _muat_meta_riwayat()
+            if d.get("nama_file") in nama_valid
+        ]
+
+        storage.upload_file(
+            "master/riwayat_master_meta.json",
+            json.dumps(daftar, ensure_ascii=False).encode("utf-8"),
+            "application/json"
+        )
+
+    else:
+        if not MASTER_XLSX_PATH.exists():
+            return
+
+        RIWAYAT_MASTER_DIR.mkdir(parents=True, exist_ok=True)
+
+        stempel = datetime.datetime.now().strftime("%Y-%m-%d_%H%M%S")
+        nama_file = f"master_data_{stempel}.xlsx"
+
+        shutil.copy2(
+            MASTER_XLSX_PATH,
+            RIWAYAT_MASTER_DIR / nama_file
+        )
+
+        semua = sorted(
+            RIWAYAT_MASTER_DIR.glob("*.xlsx"),
+            key=lambda p: p.stat().st_mtime
+        )
+
+        for f in semua[:-MAKS_RIWAYAT_MASTER]:
+            f.unlink(missing_ok=True)
+
+        _catat_meta_riwayat(nama_file, label)
 
 
 def _daftar_riwayat_master():
-    """List cadangan (terbaru duluan) + labelnya, buat ditampilin di halaman
-    Kelola Data & dropdown versi di Referensi Harga."""
+    """Menampilkan daftar cadangan data master."""
+
+    label_per_file = {
+        d["nama_file"]: d["label"]
+        for d in _muat_meta_riwayat()
+    }
+
+    if os.environ.get("VERCEL") == "1":
+        files = storage.list_files("master/riwayat")
+
+        files = [
+            f for f in files
+            if f.get("name", "").endswith(".xlsx")
+        ]
+
+        files.sort(
+            key=lambda f: f.get("created_at") or f.get("updated_at") or "",
+            reverse=True
+        )
+
+        hasil = []
+
+        for f in files:
+            waktu = f.get("created_at") or f.get("updated_at")
+            ukuran = (f.get("metadata") or {}).get("size", 0)
+
+            tanggal = ""
+            if waktu:
+                try:
+                    tanggal = datetime.datetime.fromisoformat(
+                        waktu.replace("Z", "+00:00")
+                    ).strftime("%d-%m-%Y")
+                except (ValueError, TypeError):
+                    pass
+
+            hasil.append({
+                "nama_file": f["name"],
+                "label": label_per_file.get(
+                    f["name"], "Tanpa nama"
+                ),
+                "waktu": tanggal,
+                "ukuran_kb": round(int(ukuran) / 1024, 1)
+            })
+
+        return hasil
+
     if not RIWAYAT_MASTER_DIR.exists():
         return []
-    label_per_file = {d["nama_file"]: d["label"] for d in _muat_meta_riwayat()}
+
     files = sorted(
-        RIWAYAT_MASTER_DIR.glob("*.xlsx"), key=lambda p: p.stat().st_mtime, reverse=True
+        RIWAYAT_MASTER_DIR.glob("*.xlsx"),
+        key=lambda p: p.stat().st_mtime,
+        reverse=True
     )
+
     return [
         {
             "nama_file": f.name,
             "label": label_per_file.get(f.name, "Tanpa nama"),
-            "waktu": datetime.datetime.fromtimestamp(f.stat().st_mtime).strftime("%d-%m-%Y"),
+            "waktu": datetime.datetime.fromtimestamp(
+                f.stat().st_mtime
+            ).strftime("%d-%m-%Y"),
             "ukuran_kb": round(f.stat().st_size / 1024, 1),
         }
         for f in files
@@ -159,21 +321,70 @@ def _daftar_riwayat_master():
 
 
 def _muat_master_data():
+
+    # MODE VERCEL: baca dari Supabase Storage
+    if os.environ.get("VERCEL") == "1":
+
+        try:
+            isi_json = storage.download_file("master/master_data.json")
+            data = json.loads(isi_json.decode("utf-8"))
+
+            if not isinstance(data, list):
+                raise ValueError("Format master_data.json harus berupa list.")
+
+            print(
+                f"[master_data] Memuat {len(data)} komoditas dari Supabase."
+            )
+            return data
+
+        except requests.exceptions.HTTPError as e:
+            if e.response is None or e.response.status_code != 404:
+                raise
+
+            print(
+                "[master_data] JSON belum tersedia. "
+                "Membaca ulang dari Excel Supabase."
+            )
+
+            isi_xlsx = storage.download_file(
+                "master/RH_KABU__SUSENAS_MARET_.xlsx"
+            )
+
+            data = baca_master_data_dari_excel(BytesIO(isi_xlsx))
+
+            storage.upload_file(
+                "master/master_data.json",
+                json.dumps(
+                    data,
+                    ensure_ascii=False,
+                    indent=None
+                ).encode("utf-8"),
+                "application/json"
+            )
+
+            return data
+
+    # MODE LOKAL: tetap gunakan folder data seperti sebelumnya
     xlsx_ada = MASTER_XLSX_PATH.exists()
     json_ada = MASTER_JSON_PATH.exists()
 
     xlsx_lebih_baru = (
         xlsx_ada
         and json_ada
-        and MASTER_XLSX_PATH.stat().st_mtime > MASTER_JSON_PATH.stat().st_mtime
+        and MASTER_XLSX_PATH.stat().st_mtime
+        > MASTER_JSON_PATH.stat().st_mtime
     )
 
     if xlsx_ada and (not json_ada or xlsx_lebih_baru):
         print("[master_data] Membaca ulang dari Excel:", MASTER_XLSX_PATH)
+
         data = baca_master_data_dari_excel(MASTER_XLSX_PATH)
+
         MASTER_JSON_PATH.write_text(
-            json.dumps(data, ensure_ascii=False, indent=None), encoding="utf-8"
+            json.dumps(data, ensure_ascii=False, indent=None),
+            encoding="utf-8"
         )
+
         return data
 
     if json_ada:
@@ -181,9 +392,10 @@ def _muat_master_data():
             return json.load(f)
 
     print(
-        "[master_data] Tidak ada data/master_data.json maupun Excel sumber -- "
+        "[master_data] Tidak ada data master -- "
         "fitur Cek Kewajaran & Referensi Harga bakal kosong."
     )
+
     return []
 
 
@@ -213,6 +425,31 @@ HARGA_HARIAN_XLSX_PATH = Path(__file__).parent / "data" / "Tabel_Harga_Berdasark
 
 
 def _muat_harga_harian():
+
+    if os.environ.get("VERCEL") == "1":
+        try:
+            isi = storage.download_file("harga/harga_harian.json")
+            data = json.loads(isi.decode("utf-8"))
+
+            if not isinstance(data, list):
+                raise ValueError(
+                    "Format harga_harian.json harus berupa list."
+                )
+
+            print(
+                f"[harga_harian] Memuat {len(data)} record dari Supabase."
+            )
+            return data
+
+        except requests.exceptions.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                print(
+                    "[harga_harian] File tidak tersedia di Supabase -- "
+                    "fitur Prediksi Harga nonaktif."
+                )
+                return []
+            raise
+
     if HARGA_HARIAN_PATH.exists():
         with open(HARGA_HARIAN_PATH, "r", encoding="utf-8") as f:
             data = json.load(f)
@@ -226,6 +463,7 @@ def _muat_harga_harian():
         "[harga_harian] Tidak ada data/harga_harian.json -- "
         "fitur Prediksi Harga nonaktif."
     )
+
     return []
 
 def _bangun_index_harga_harian(harga_harian):
@@ -273,22 +511,13 @@ HARGA_PER_NAMA, GRUP_PER_NAMA, SATUAN_PER_NAMA = _bangun_index_harga_harian(HARG
 #     (sama kayak pola MASTER_DATA di atas), bukan tiap ada request.
 #     Konsekuensinya: waktu startup server jadi lebih lama (~1 detik x
 #     jumlah komoditas), tapi halaman Prediksi sendiri jadi instan.
-from sarima import prediksi_sarima
+from sarima import prediksi_sarima, ringkasan_sarima
 
 MIN_TITIK_SARIMA = 40  # minimal titik data biar SARIMA bisa dilatih (lihat sarima.py)
 
 
 def ringkas_arah_sarima(seri, jumlah_hari=7):
-    hasil = prediksi_sarima(seri, jumlah_hari=jumlah_hari)
-    harga_terakhir = hasil["harga_terakhir"]
-    harga_prediksi = hasil["prediksi"][-1]["harga_prediksi"]
-    persen = (
-        round(((harga_prediksi - harga_terakhir) / harga_terakhir) * 1000) / 10
-        if harga_terakhir
-        else 0
-    )
-    status = "naik" if persen > 1 else "turun" if persen < -1 else "stabil"
-    return harga_terakhir, harga_prediksi, persen, status
+    return ringkasan_sarima(seri, jumlah_hari=jumlah_hari)
 
 
 def _hitung_ringkasan_prediksi():
@@ -316,18 +545,9 @@ def _hitung_ringkasan_prediksi():
         )
     return hasil
 
-
-if HARGA_PER_NAMA:
-    print(
-        f"[prediksi] Menghitung ringkasan SARIMA buat {len(HARGA_PER_NAMA)} "
-        "komoditas (sekali di awal, mohon tunggu)..."
-    )
-    _t0 = datetime.datetime.now()
-    RINGKASAN_PREDIKSI = _hitung_ringkasan_prediksi()
-    _detik = (datetime.datetime.now() - _t0).total_seconds()
-    print(f"[prediksi] Selesai dalam {_detik:.1f} detik.")
-else:
-    RINGKASAN_PREDIKSI = []
+# Ringkasan SARIMA dihitung secara lazy saat endpoint dipanggil.
+# Tujuannya agar aplikasi tidak lambat saat startup.
+RINGKASAN_PREDIKSI = None
 
 
 # ---------------------------------------------------------------
@@ -374,7 +594,7 @@ def _update_harga_harian_otomatis():
     except Exception as e:
         print(f"[update-harian] GAGAL ambil/update data PIHPS: {e}")
         print("[update-harian] Data yang lama tetap dipakai, coba lagi besok.")
-        return
+        return False
 
     # Reload data + index dari file yang baru aja ditulis update_pihps.main()
     HARGA_HARIAN = _muat_harga_harian()
@@ -382,26 +602,30 @@ def _update_harga_harian_otomatis():
         HARGA_HARIAN
     )
 
-    print("[update-harian] Menghitung ulang ringkasan SARIMA...")
-    _t0 = datetime.datetime.now()
-    RINGKASAN_PREDIKSI = _hitung_ringkasan_prediksi()
-    _detik = (datetime.datetime.now() - _t0).total_seconds()
-    print(f"[update-harian] Selesai dalam {_detik:.1f} detik. Data & ringkasan aktif.")
+     # Kosongkan cache agar ringkasan dihitung ulang saat diminta.
+    RINGKASAN_PREDIKSI = None
+
+    print("[update-harian] Data harga berhasil diperbarui.")
+    return True
 
 
 def _mulai_scheduler_harian():
-    """Nyalain scheduler background yang manggil _update_harga_harian_otomatis
-    tiap hari jam UPDATE_HARIAN_JAM:UPDATE_HARIAN_MENIT (default 02:00).
-    CATATAN: cuma boleh jalan di SATU proses server (lihat Procfile:
-    --workers 1) -- kalau workers ditambah, scheduler ini bakal nyala di
-    tiap worker dan update-nya kepanggil berkali-kali tiap hari."""
+    """Menjalankan scheduler hanya pada lingkungan lokal."""
+
+    # Vercel menggunakan mekanisme Cron, bukan background scheduler.
+    if os.environ.get("VERCEL") == "1":
+        print(
+            "[update-harian] APScheduler NONAKTIF di Vercel. "
+            "Pembaruan akan menggunakan Vercel Cron."
+        )
+        return
+
     try:
         from apscheduler.schedulers.background import BackgroundScheduler
     except ImportError:
         print(
             "[update-harian] Package 'apscheduler' belum terinstall -- "
-            "update harga harian otomatis NONAKTIF. Install lewat "
-            "'pip install apscheduler' (sudah ada di requirements.txt)."
+            "update harga harian otomatis NONAKTIF."
         )
         return
 
@@ -409,7 +633,7 @@ def _mulai_scheduler_harian():
     scheduler.add_job(
         _update_harga_harian_otomatis,
         trigger="cron",
-        day_of_week="mon-fri",  # PIHPS cuma update hari kerja -- Sabtu/Minggu dilewati, gak ada gunanya ditembak
+        day_of_week="mon-fri",
         hour=UPDATE_HARIAN_JAM,
         minute=UPDATE_HARIAN_MENIT,
         id="update_harga_harian",
@@ -461,7 +685,7 @@ _mulai_scheduler_harian()
 # Dijalanin di THREAD terpisah (bukan langsung/blocking) biar halaman web
 # tetap bisa langsung diakses sementara update+hitung ulang SARIMA (bisa
 # ~30-45 detik) jalan di belakang layar.
-if _perlu_catch_up():
+if os.environ.get("VERCEL") != "1" and _perlu_catch_up():
     print(
         "[update-harian] Data lebih dari 1 hari kerja ketinggalan -- "
         "catch-up otomatis sekarang (gak nunggu jam 15:30)..."
@@ -532,21 +756,61 @@ def komoditas():
 #     Cek Kewajaran. Kalau mau versi lama itu jadi AKTIF, pakai tombol
 #     "Pulihkan" di halaman Kelola Data, bukan lewat sini.
 # ---------------------------------------------------------------
+
 @app.route("/api/referensi/<nama_file>")
 def api_referensi_versi(nama_file):
     if nama_file == "aktif":
         return jsonify(MASTER_DATA)
 
-    sumber_path = (RIWAYAT_MASTER_DIR / nama_file).resolve()
-    if RIWAYAT_MASTER_DIR.resolve() not in sumber_path.parents or not sumber_path.exists():
+    # Pastikan hanya nama file Excel yang diizinkan.
+    if (
+        not nama_file.endswith(".xlsx")
+        or "/" in nama_file
+        or "\\" in nama_file
+        or nama_file in (".", "..")
+    ):
         return jsonify({"error": "Versi data tidak ditemukan."}), 404
 
     try:
-        data = baca_master_data_dari_excel(sumber_path)
+        if os.environ.get("VERCEL") == "1":
+            isi = storage.download_file(
+                f"master/riwayat/{nama_file}"
+            )
+            data = baca_master_data_dari_excel(BytesIO(isi))
+
+        else:
+            sumber_path = (
+                RIWAYAT_MASTER_DIR / nama_file
+            ).resolve()
+
+            if (
+                RIWAYAT_MASTER_DIR.resolve() not in sumber_path.parents
+                or not sumber_path.exists()
+            ):
+                return jsonify(
+                    {"error": "Versi data tidak ditemukan."}
+                ), 404
+
+            data = baca_master_data_dari_excel(sumber_path)
+
+    except requests.exceptions.HTTPError as e:
+        if e.response is not None and e.response.status_code == 404:
+            return jsonify(
+                {"error": "Versi data tidak ditemukan."}
+            ), 404
+
+        return jsonify(
+            {"error": "Gagal mengambil file versi dari penyimpanan."}
+        ), 500
+
     except Exception as e:
-        return jsonify({"error": f"Gagal membaca file versi ini: {e}"}), 500
+        print(f"[referensi] Gagal membaca versi {nama_file}: {e}")
+        return jsonify(
+            {"error": "Gagal membaca file versi ini."}
+        ), 500
 
     return jsonify(data)
+
 
 
 @app.route("/about")
@@ -605,17 +869,18 @@ def logout():
 #     otomatis ikut ke-update semua -- perlu restart proses biar semua
 #     worker baca file yang baru.
 # ---------------------------------------------------------------
+
 @app.route("/kelola-data", methods=["GET", "POST"])
 def kelola_data():
     global MASTER_DATA, DATA_BY_LABEL
 
-    # Cek apakah user sudah login
     if not session.get("is_admin"):
         flash("Anda harus login untuk mengakses halaman ini.", "error")
         return redirect(url_for("login"))
 
     if request.method == "POST":
         file_upload = request.files.get("file_excel")
+
         if not file_upload or file_upload.filename == "":
             flash("Pilih file Excel (.xlsx) terlebih dahulu.", "error")
             return redirect(url_for("kelola_data"))
@@ -625,91 +890,141 @@ def kelola_data():
             return redirect(url_for("kelola_data"))
 
         label_versi = request.form.get("label_versi", "").strip()
+
         if not label_versi:
             flash("Isi dulu nama versinya (misal: Susenas 2026).", "error")
             return redirect(url_for("kelola_data"))
 
-        # ─── OPSI 2: CEK NAMA VERSI SUDAH DIPAKAI? ─────────────────
-        # Bandingkan dengan nama versi yang AKTIF sekarang + semua nama
-        # versi yang ada di riwayat. Kalau sudah ada, tolak upload-nya.
+        # Periksa apakah nama versi sudah pernah digunakan.
         versi_aktif_sekarang = _muat_versi_aktif()
+
         label_sudah_dipakai = (
-            versi_aktif_sekarang["label"] == label_versi
-            or any(d["label"] == label_versi for d in _muat_meta_riwayat())
+            versi_aktif_sekarang.get("label") == label_versi
+            or any(
+                d.get("label") == label_versi
+                for d in _muat_meta_riwayat()
+            )
         )
+
         if label_sudah_dipakai:
             flash(
                 f'Versi "{label_versi}" sudah pernah dipakai. '
-                "Gunakan nama versi yang berbeda (mis. tambahkan tanggal).",
+                "Gunakan nama versi yang berbeda.",
                 "error",
             )
             return redirect(url_for("kelola_data"))
-        # ──────────────────────────────────────────────────────────
 
-        # Simpan ke file sementara dulu -- file lama BELUM disentuh.
-        temp_path = MASTER_XLSX_PATH.parent / "_kelola_data_tmp.xlsx"
-        file_upload.save(temp_path)
+        # Baca file upload ke memori.
+        file_baru = file_upload.read()
 
+        if not file_baru:
+            flash("File Excel kosong.", "error")
+            return redirect(url_for("kelola_data"))
+
+        # Validasi struktur dan isi Excel sebelum mengubah data aktif.
         try:
-            data_baru = baca_master_data_dari_excel(temp_path)
+            data_baru = baca_master_data_dari_excel(BytesIO(file_baru))
         except Exception as e:
-            temp_path.unlink(missing_ok=True)
             flash(
-                f"Gagal membaca file ({e}). Pastikan strukturnya sama seperti "
-                "file batas kewajaran yang biasa dipakai. Data lama tidak berubah.",
+                f"Gagal membaca file ({e}). Pastikan strukturnya benar. "
+                "Data lama tidak berubah.",
                 "error",
             )
             return redirect(url_for("kelola_data"))
 
         if not data_baru:
-            temp_path.unlink(missing_ok=True)
             flash(
-                "Tidak ada komoditas valid ditemukan di file ini. Data lama "
-                "tidak berubah. Cek kembali kolom Kode/Nama/Satuan/Min/Max.",
+                "Tidak ada komoditas valid ditemukan. Data lama tidak berubah.",
                 "error",
             )
             return redirect(url_for("kelola_data"))
 
-        # ─── OPSI 1: CEK HASH FILE SAMA? ───────────────────────────
-        # Bandingkan isi file baru dengan file yang sedang aktif pakai
-        # MD5. Kalau identik, tolak -- tidak ada gunanya upload ulang.
-        def _hash_file(path):
-            h = hashlib.md5()
-            with open(path, "rb") as f:
-                for chunk in iter(lambda: f.read(8192), b""):
-                    h.update(chunk)
-            return h.hexdigest()
+        # Bandingkan hash file baru dengan Excel aktif.
+        hash_baru = hashlib.md5(file_baru).hexdigest()
+        file_lama = None
 
-        if MASTER_XLSX_PATH.exists():
-            hash_lama = _hash_file(MASTER_XLSX_PATH)
-            hash_baru = _hash_file(temp_path)
+        try:
+            if os.environ.get("VERCEL") == "1":
+                try:
+                    file_lama = storage.download_file(
+                        "master/RH_KABU__SUSENAS_MARET_.xlsx"
+                    )
+                except requests.exceptions.HTTPError as e:
+                    if e.response is None or e.response.status_code != 404:
+                        raise
+            elif MASTER_XLSX_PATH.exists():
+                file_lama = MASTER_XLSX_PATH.read_bytes()
+
+        except Exception as e:
+            print(f"[kelola-data] Gagal membaca Excel aktif: {e}")
+            flash(
+                "Gagal memeriksa data aktif. Upload dibatalkan.",
+                "error",
+            )
+            return redirect(url_for("kelola_data"))
+
+        if file_lama is not None:
+            hash_lama = hashlib.md5(file_lama).hexdigest()
+
             if hash_lama == hash_baru:
-                temp_path.unlink(missing_ok=True)
                 flash(
                     "File ini identik dengan data yang sedang aktif. "
                     "Tidak ada perubahan yang dilakukan.",
                     "error",
                 )
                 return redirect(url_for("kelola_data"))
-        # ──────────────────────────────────────────────────────────
 
-        # Backup versi lama, timpa file, update memory & versi aktif
+        # Cadangkan versi lama sebelum mengganti data aktif.
         versi_lama = _muat_versi_aktif()
-        _backup_master_xlsx(label=versi_lama.get("label"))
-        shutil.move(str(temp_path), str(MASTER_XLSX_PATH))
-        MASTER_JSON_PATH.write_text(
-            json.dumps(data_baru, ensure_ascii=False, indent=None), encoding="utf-8"
-        )
 
-        # Reload langsung di memori -- gak perlu restart server.
-        MASTER_DATA = data_baru
-        DATA_BY_LABEL = {item["Label"]: item for item in MASTER_DATA}
-        _simpan_versi_aktif(label_versi)
+        try:
+            _backup_master_xlsx(label=versi_lama.get("label"))
+
+            isi_json = json.dumps(
+                data_baru,
+                ensure_ascii=False,
+                indent=None,
+            ).encode("utf-8")
+
+            if os.environ.get("VERCEL") == "1":
+                storage.upload_file(
+                    "master/RH_KABU__SUSENAS_MARET_.xlsx",
+                    file_baru,
+                    "application/vnd.openxmlformats-officedocument."
+                    "spreadsheetml.sheet",
+                )
+
+                storage.upload_file(
+                    "master/master_data.json",
+                    isi_json,
+                    "application/json",
+                )
+
+            else:
+                MASTER_XLSX_PATH.write_bytes(file_baru)
+                MASTER_JSON_PATH.write_bytes(isi_json)
+
+            # Perbarui data aktif di memori.
+            MASTER_DATA = data_baru
+            DATA_BY_LABEL = {
+                item["Label"]: item for item in MASTER_DATA
+            }
+
+            _simpan_versi_aktif(label_versi)
+
+        except Exception as e:
+            print(f"[kelola-data] Gagal menyimpan versi baru: {e}")
+            flash(
+                "Gagal menyimpan data baru. Periksa koneksi penyimpanan "
+                "dan log server sebelum mencoba kembali.",
+                "error",
+            )
+            return redirect(url_for("kelola_data"))
 
         flash(
             f'Berhasil! Versi "{label_versi}" ({len(data_baru)} komoditas) '
-            "langsung aktif di menu Cek Kewajaran & Referensi Harga. Versi "
-            "sebelumnya tersimpan di Riwayat di bawah.",
+            "langsung aktif di menu Cek Kewajaran & Referensi Harga. "
+            "Versi sebelumnya tersimpan di Riwayat.",
             "success",
         )
         return redirect(url_for("kelola_data"))
@@ -723,65 +1038,205 @@ def kelola_data():
         maks_riwayat=MAKS_RIWAYAT_MASTER,
     )
 
+
 @app.route("/kelola-data/template")
 def unduh_template():
     """Mengirim file template Excel kosong untuk diisi pengguna."""
-    # Pastikan user sudah login
+
     if not session.get("is_admin"):
         flash("Anda harus login untuk mengunduh template.", "error")
         return redirect(url_for("login"))
 
-    # Path ke file template
-    template_path = Path(__file__).parent / "data" / "template_batas_kewajaran.xlsx"
-    
-    if not template_path.exists():
-        flash("File template tidak ditemukan di server. Hubungi administrator.", "error")
+    try:
+        if os.environ.get("VERCEL") == "1":
+            isi = storage.download_file(
+                "template/template_batas_kewajaran.xlsx"
+            )
+
+            return send_file(
+                BytesIO(isi),
+                as_attachment=True,
+                download_name="Template_Batas_Kewajaran.xlsx",
+                mimetype=(
+                    "application/vnd.openxmlformats-officedocument."
+                    "spreadsheetml.sheet"
+                ),
+            )
+
+        template_path = (
+            Path(__file__).parent
+            / "data"
+            / "template_batas_kewajaran.xlsx"
+        )
+
+        if not template_path.exists():
+            flash(
+                "File template tidak ditemukan di server. "
+                "Hubungi administrator.",
+                "error",
+            )
+            return redirect(url_for("kelola_data"))
+
+        return send_from_directory(
+            template_path.parent,
+            template_path.name,
+            as_attachment=True,
+            download_name="Template_Batas_Kewajaran.xlsx",
+        )
+
+    except Exception as e:
+        print(f"[template] Gagal mengunduh template: {e}")
+        flash("Gagal mengunduh template Excel.", "error")
         return redirect(url_for("kelola_data"))
 
-    # Kirim file sebagai attachment (download)
-    return send_from_directory(
-        template_path.parent, 
-        template_path.name, 
-        as_attachment=True, 
-        download_name="Template_Batas_Kewajaran.xlsx"
-    )
+
 
 @app.route("/kelola-data/unduh/<nama_file>")
 def unduh_riwayat_master(nama_file):
     if not session.get("is_admin"):
         flash("Anda harus login untuk mengunduh file ini.", "error")
         return redirect(url_for("login"))
-        
-    return send_from_directory(RIWAYAT_MASTER_DIR, nama_file, as_attachment=True)
+
+    # Validasi nama file.
+    if (
+        not nama_file.endswith(".xlsx")
+        or "/" in nama_file
+        or "\\" in nama_file
+        or nama_file in (".", "..")
+    ):
+        flash("File riwayat tidak valid.", "error")
+        return redirect(url_for("kelola_data"))
+
+    try:
+        if os.environ.get("VERCEL") == "1":
+            isi = storage.download_file(
+                f"master/riwayat/{nama_file}"
+            )
+
+            return send_file(
+                BytesIO(isi),
+                as_attachment=True,
+                download_name=nama_file,
+                mimetype=(
+                    "application/vnd.openxmlformats-officedocument."
+                    "spreadsheetml.sheet"
+                ),
+            )
+
+        sumber_path = (
+            RIWAYAT_MASTER_DIR / nama_file
+        ).resolve()
+
+        if (
+            RIWAYAT_MASTER_DIR.resolve() not in sumber_path.parents
+            or not sumber_path.is_file()
+        ):
+            flash("File riwayat tidak ditemukan.", "error")
+            return redirect(url_for("kelola_data"))
+
+        return send_from_directory(
+            RIWAYAT_MASTER_DIR,
+            nama_file,
+            as_attachment=True,
+        )
+
+    except requests.exceptions.HTTPError as e:
+        if e.response is not None and e.response.status_code == 404:
+            flash("File riwayat tidak ditemukan.", "error")
+        else:
+            print(f"[riwayat] Gagal mengunduh file: {e}")
+            flash("Gagal mengunduh file riwayat.", "error")
+
+    except Exception as e:
+        print(f"[riwayat] Gagal mengunduh file: {e}")
+        flash("Gagal mengunduh file riwayat.", "error")
+
+    return redirect(url_for("kelola_data"))
+
+
 
 @app.route("/kelola-data/hapus", methods=["POST"])
 def hapus_riwayat_master():
-    """Hapus SATU file backup dari folder riwayat."""
-    # Proteksi session
+    """Hapus satu file backup dari riwayat."""
+
     if not session.get("is_admin"):
         flash("Anda harus login untuk menghapus data.", "error")
         return redirect(url_for("login"))
 
     nama_file = request.form.get("nama_file", "")
-    sumber_path = (RIWAYAT_MASTER_DIR / nama_file).resolve()
 
-    # Pastikan file ada & di dalam folder riwayat (cegah path traversal)
-    if RIWAYAT_MASTER_DIR.resolve() not in sumber_path.parents or not sumber_path.exists():
-        flash("File riwayat tidak ditemukan.", "error")
+    # Validasi nama file agar tidak bisa mengakses lokasi lain.
+    if (
+        not nama_file.endswith(".xlsx")
+        or "/" in nama_file
+        or "\\" in nama_file
+        or nama_file in (".", "..")
+    ):
+        flash("Nama file riwayat tidak valid.", "error")
         return redirect(url_for("kelola_data"))
 
-    # Hapus file .xlsx
-    sumber_path.unlink()
+    try:
+        if os.environ.get("VERCEL") == "1":
+            # Pastikan file tersedia sebelum dihapus.
+            storage.download_file(
+                f"master/riwayat/{nama_file}"
+            )
 
-    # Hapus juga entri meta-nya (biar tidak ada "hantu" di daftar)
-    daftar_meta = _muat_meta_riwayat()
-    daftar_meta = [d for d in daftar_meta if d["nama_file"] != nama_file]
-    RIWAYAT_META_PATH.write_text(
-        json.dumps(daftar_meta, ensure_ascii=False), encoding="utf-8"
-    )
+            storage.delete_file(
+                f"master/riwayat/{nama_file}"
+            )
 
-    flash(f"File riwayat berhasil dihapus.", "success")
+        else:
+            sumber_path = (
+                RIWAYAT_MASTER_DIR / nama_file
+            ).resolve()
+
+            if (
+                RIWAYAT_MASTER_DIR.resolve() not in sumber_path.parents
+                or not sumber_path.is_file()
+            ):
+                flash("File riwayat tidak ditemukan.", "error")
+                return redirect(url_for("kelola_data"))
+
+            sumber_path.unlink()
+
+        # Perbarui metadata setelah file berhasil dihapus.
+        daftar_meta = _muat_meta_riwayat()
+
+        daftar_meta = [
+            d for d in daftar_meta
+            if d.get("nama_file") != nama_file
+        ]
+
+        isi_meta = json.dumps(
+            daftar_meta,
+            ensure_ascii=False
+        ).encode("utf-8")
+
+        if os.environ.get("VERCEL") == "1":
+            storage.upload_file(
+                "master/riwayat_master_meta.json",
+                isi_meta,
+                "application/json"
+            )
+        else:
+            RIWAYAT_META_PATH.write_bytes(isi_meta)
+
+        flash("File riwayat berhasil dihapus.", "success")
+
+    except requests.exceptions.HTTPError as e:
+        if e.response is not None and e.response.status_code == 404:
+            flash("File riwayat tidak ditemukan.", "error")
+        else:
+            print(f"[riwayat] Gagal menghapus file: {e}")
+            flash("Gagal menghapus file riwayat.", "error")
+
+    except Exception as e:
+        print(f"[riwayat] Gagal menghapus file: {e}")
+        flash("Terjadi kesalahan saat menghapus file riwayat.", "error")
+
     return redirect(url_for("kelola_data"))
+
 
 
 @app.route("/kelola-data/pulihkan", methods=["POST"])
@@ -793,47 +1248,113 @@ def pulihkan_riwayat_master():
         return redirect(url_for("login"))
 
     nama_file = request.form.get("nama_file", "")
-    sumber_path = (RIWAYAT_MASTER_DIR / nama_file).resolve()
 
-    # Pastikan hasil gabungan path tetap di DALAM folder riwayat (cegah
-    # path traversal kalau ada yang iseng nge-utak-atik nama_file).
-    if RIWAYAT_MASTER_DIR.resolve() not in sumber_path.parents or not sumber_path.exists():
-        flash("File riwayat tidak ditemukan.", "error")
+    # Validasi nama file.
+    if (
+        not nama_file.endswith(".xlsx")
+        or "/" in nama_file
+        or "\\" in nama_file
+        or nama_file in (".", "..")
+    ):
+        flash("Nama file riwayat tidak valid.", "error")
         return redirect(url_for("kelola_data"))
 
     try:
-        data_pulihkan = baca_master_data_dari_excel(sumber_path)
+        # Ambil file riwayat dari penyimpanan.
+        if os.environ.get("VERCEL") == "1":
+            file_pulihkan = storage.download_file(
+                f"master/riwayat/{nama_file}"
+            )
+            sumber_excel = BytesIO(file_pulihkan)
+
+        else:
+            sumber_path = (
+                RIWAYAT_MASTER_DIR / nama_file
+            ).resolve()
+
+            if (
+                RIWAYAT_MASTER_DIR.resolve() not in sumber_path.parents
+                or not sumber_path.is_file()
+            ):
+                flash("File riwayat tidak ditemukan.", "error")
+                return redirect(url_for("kelola_data"))
+
+            file_pulihkan = sumber_path.read_bytes()
+            sumber_excel = BytesIO(file_pulihkan)
+
+        data_pulihkan = baca_master_data_dari_excel(sumber_excel)
+
+        if not data_pulihkan:
+            flash("File riwayat ini tidak berisi komoditas valid.", "error")
+            return redirect(url_for("kelola_data"))
+
+        # Ambil label versi dari metadata.
+        daftar_meta = _muat_meta_riwayat()
+
+        label_dipulihkan = next(
+            (
+                d.get("label", "Tanpa nama")
+                for d in daftar_meta
+                if d.get("nama_file") == nama_file
+            ),
+            "Tanpa nama",
+        )
+
+        # Backup versi aktif sebelum pemulihan.
+        versi_lama = _muat_versi_aktif()
+        _backup_master_xlsx(label=versi_lama.get("label"))
+
+        isi_json = json.dumps(
+            data_pulihkan,
+            ensure_ascii=False,
+            indent=None
+        ).encode("utf-8")
+
+        if os.environ.get("VERCEL") == "1":
+            # Simpan versi yang dipulihkan ke Supabase.
+            storage.upload_file(
+                "master/RH_KABU__SUSENAS_MARET_.xlsx",
+                file_pulihkan,
+                "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+            )
+
+            storage.upload_file(
+                "master/master_data.json",
+                isi_json,
+                "application/json"
+            )
+
+        else:
+            MASTER_XLSX_PATH.write_bytes(file_pulihkan)
+            MASTER_JSON_PATH.write_bytes(isi_json)
+
+        # Perbarui data aktif di memori aplikasi.
+        MASTER_DATA = data_pulihkan
+        DATA_BY_LABEL = {
+            item["Label"]: item for item in MASTER_DATA
+        }
+
+        _simpan_versi_aktif(label_dipulihkan)
+
+        flash(
+            f'Berhasil dipulihkan ke versi "{label_dipulihkan}" '
+            f"({len(data_pulihkan)} komoditas).",
+            "success",
+        )
+
+    except requests.exceptions.HTTPError as e:
+        if e.response is not None and e.response.status_code == 404:
+            flash("File riwayat tidak ditemukan.", "error")
+        else:
+            print(f"[pulihkan] Kesalahan penyimpanan: {e}")
+            flash("Gagal memulihkan versi. Periksa penyimpanan dan log server.", "error")
+
     except Exception as e:
-        flash(f"Gagal membaca file riwayat ini ({e}).", "error")
-        return redirect(url_for("kelola_data"))
+        print(f"[pulihkan] Gagal memulihkan versi: {e}")
+        flash("Terjadi kesalahan saat memulihkan versi data.", "error")
 
-    if not data_pulihkan:
-        flash("File riwayat ini tidak berisi komoditas valid.", "error")
-        return redirect(url_for("kelola_data"))
-
-    # Label versi yang bakal dipulihkan (dari catatan meta pas dia di-backup).
-    label_dipulihkan = next(
-        (d["label"] for d in _muat_meta_riwayat() if d["nama_file"] == nama_file),
-        "Tanpa nama",
-    )
-
-    # Backup versi yang lagi aktif SEKARANG dulu (jaga-jaga), baru dipulihkan.
-    versi_lama = _muat_versi_aktif()
-    _backup_master_xlsx(label=versi_lama.get("label"))
-    shutil.copy2(sumber_path, MASTER_XLSX_PATH)
-    MASTER_JSON_PATH.write_text(
-        json.dumps(data_pulihkan, ensure_ascii=False, indent=None), encoding="utf-8"
-    )
-    MASTER_DATA = data_pulihkan
-    DATA_BY_LABEL = {item["Label"]: item for item in MASTER_DATA}
-    _simpan_versi_aktif(label_dipulihkan)
-
-    flash(
-        f'Berhasil dipulihkan ke versi "{label_dipulihkan}" '
-        f"({len(data_pulihkan)} komoditas).",
-        "success",
-    )
     return redirect(url_for("kelola_data"))
+
 
 
 @app.route("/prediksi")
@@ -929,13 +1450,24 @@ def api_cek_harga():
 #    yang udah dihitung di awal (lihat bagian 1c di atas).
 # ---------------------------------------------------------------
 
-
 @app.route("/api/prediksi/ringkasan")
 def api_prediksi_ringkasan():
+    global RINGKASAN_PREDIKSI
+
+    if RINGKASAN_PREDIKSI is None:
+        print("[prediksi] Menghitung ringkasan SARIMA...")
+        _t0 = datetime.datetime.now()
+
+        RINGKASAN_PREDIKSI = _hitung_ringkasan_prediksi()
+
+        _detik = (datetime.datetime.now() - _t0).total_seconds()
+        print(f"[prediksi] Ringkasan selesai dalam {_detik:.1f} detik.")
+
     naik = sorted(
         (h for h in RINGKASAN_PREDIKSI if h["status"] == "naik"),
         key=lambda h: -h["persen_perubahan"],
     )[:5]
+
     turun = sorted(
         (h for h in RINGKASAN_PREDIKSI if h["status"] == "turun"),
         key=lambda h: h["persen_perubahan"],
@@ -965,6 +1497,44 @@ def api_prediksi():
     hasil["nama"] = nama
     hasil["satuan"] = SATUAN_PER_NAMA.get(nama, "Kg")
     return jsonify(hasil)
+
+
+@app.route("/api/cron/update-harian", methods=["GET"])
+def cron_update_harian():
+    cron_secret = os.environ.get("CRON_SECRET", "")
+
+    if not cron_secret:
+        return jsonify({
+            "error": "CRON_SECRET belum dikonfigurasi."
+        }), 500
+
+    authorization = request.headers.get("Authorization", "")
+
+    if authorization != f"Bearer {cron_secret}":
+        return jsonify({
+            "error": "Unauthorized."
+        }), 401
+
+    try:
+        berhasil = _update_harga_harian_otomatis()
+
+        if not berhasil:
+            return jsonify({
+                "success": False,
+                "message": "Pembaruan harga PIHPS gagal."
+            }), 500
+
+        return jsonify({
+            "success": True,
+            "message": "Pembaruan harga PIHPS berhasil."
+        }), 200
+
+    except Exception as e:
+        print(f"[cron] Kesalahan pembaruan harga: {e}")
+        return jsonify({
+            "success": False,
+            "message": "Terjadi kesalahan saat memperbarui harga."
+        }), 500
 
 
 if __name__ == "__main__":

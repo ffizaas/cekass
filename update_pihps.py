@@ -1,6 +1,7 @@
 import requests
 import json
 import os
+import storage
 from datetime import datetime, timedelta
 
 from satuan import tentukan_satuan
@@ -55,18 +56,30 @@ def normalisasi_nama(nama):
     return PEMETAAN_NAMA.get(nama, nama)
 
 
+
 # ============================================================
 # BACA DATA LAMA
 # ============================================================
 
 def load_data():
 
-    if not os.path.exists(JSON_FILE):
-        print(f"File tidak ditemukan: {JSON_FILE}")
-        return []
+    if os.environ.get("VERCEL") == "1":
+        try:
+            isi = storage.download_file("harga/harga_harian.json")
+            data = json.loads(isi.decode("utf-8"))
+        except requests.exceptions.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                print("File harga harian belum tersedia di Supabase.")
+                return []
+            raise
 
-    with open(JSON_FILE, "r", encoding="utf-8") as f:
-        data = json.load(f)
+    else:
+        if not os.path.exists(JSON_FILE):
+            print(f"File tidak ditemukan: {JSON_FILE}")
+            return []
+
+        with open(JSON_FILE, "r", encoding="utf-8") as f:
+            data = json.load(f)
 
     if not isinstance(data, list):
         raise ValueError("Format JSON harus berupa list/array.")
@@ -80,16 +93,26 @@ def load_data():
 
 def save_data(data):
 
-    with open(JSON_FILE, "w", encoding="utf-8") as f:
-        json.dump(
-            data,
-            f,
-            ensure_ascii=False,
-            indent=2
-        )
+    isi = json.dumps(
+        data,
+        ensure_ascii=False,
+        indent=2
+    ).encode("utf-8")
 
-    print(f"\nFile berhasil disimpan:")
-    print(os.path.abspath(JSON_FILE))
+    if os.environ.get("VERCEL") == "1":
+        storage.upload_file(
+            "harga/harga_harian.json",
+            isi,
+            "application/json"
+        )
+        print("\nData harga berhasil disimpan ke Supabase Storage.")
+
+    else:
+        with open(JSON_FILE, "w", encoding="utf-8") as f:
+            f.write(isi.decode("utf-8"))
+
+        print("\nFile berhasil disimpan:")
+        print(os.path.abspath(JSON_FILE))
 
 
 # ============================================================

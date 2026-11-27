@@ -134,6 +134,43 @@ def _grid_search(y_latih, d, D, s):
     return terbaik
 
 
+def ringkasan_sarima(seri, jumlah_hari=7):
+    """
+    Menghasilkan ringkasan arah harga menggunakan SARIMA.
+    Grid search dan pemilihan model berdasarkan AIC tetap digunakan.
+    """
+    if len(seri) < 40:
+        raise ValueError("Riwayat harga terlalu pendek untuk SARIMA.")
+
+    y = _seri_ke_pandas(seri)
+
+    d = _tentukan_d(y)
+    D = _tentukan_D(y, MUSIMAN_S)
+
+    # Menggunakan seluruh data untuk pemilihan model AIC.
+    model_terbaik = _grid_search(y, d, D, MUSIMAN_S)
+
+    if model_terbaik is None:
+        raise RuntimeError("Semua kombinasi SARIMA gagal konvergen.")
+
+    # Forecast langsung dari model terbaik, tanpa fitting ulang.
+    ramalan = model_terbaik["hasil_fit"].get_forecast(
+        steps=jumlah_hari
+    )
+
+    harga_terakhir = int(y.iloc[-1])
+    harga_prediksi = max(0, round(float(ramalan.predicted_mean.iloc[-1])))
+
+    persen = (
+        round(((harga_prediksi - harga_terakhir) / harga_terakhir) * 1000) / 10
+        if harga_terakhir else 0
+    )
+
+    status = "naik" if persen > 1 else "turun" if persen < -1 else "stabil"
+
+    return harga_terakhir, harga_prediksi, persen, status
+
+
 def prediksi_sarima(seri, jumlah_hari=7):
     """
     seri        : list [{"tanggal": "YYYY-MM-DD", "harga": angka}, ...] terurut naik

@@ -6,3 +6,4 @@ numpy>=1.26
 gunicorn>=21
 requests>=2.31
 APScheduler>=3.10
+python-dotenv>=1.0
