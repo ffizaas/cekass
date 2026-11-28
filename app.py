@@ -548,6 +548,59 @@ def _hitung_ringkasan_prediksi():
 # Ringkasan SARIMA dihitung secara lazy saat endpoint dipanggil.
 # Tujuannya agar aplikasi tidak lambat saat startup.
 RINGKASAN_PREDIKSI = None
+RINGKASAN_PREDIKSI_PATH = "prediksi/ringkasan_prediksi.json"
+
+def _tanggal_terakhir_harga():
+    tanggal = [
+        baris.get("tanggal")
+        for baris in HARGA_HARIAN
+        if baris.get("tanggal")
+    ]
+
+    return max(tanggal) if tanggal else None
+
+
+def _muat_ringkasan_prediksi():
+    if os.environ.get("VERCEL") == "1":
+        try:
+            isi = storage.download_file(RINGKASAN_PREDIKSI_PATH)
+            cache = json.loads(isi.decode("utf-8"))
+
+            if cache.get("tanggal_data_terakhir") != _tanggal_terakhir_harga():
+                print("[prediksi] Cache sudah kedaluwarsa.")
+                return None
+
+            return cache.get("ringkasan")
+
+        except requests.exceptions.HTTPError as e:
+            if e.response is not None and e.response.status_code == 404:
+                return None
+            raise
+        except Exception as e:
+            print(f"[prediksi] Gagal memuat cache: {e}")
+            return None
+
+    return None
+
+
+def _simpan_ringkasan_prediksi(data):
+    cache = {
+        "tanggal_data_terakhir": _tanggal_terakhir_harga(),
+        "ringkasan": data
+    }
+
+    isi = json.dumps(
+        cache,
+        ensure_ascii=False,
+        indent=2
+    ).encode("utf-8")
+
+    if os.environ.get("VERCEL") == "1":
+        storage.upload_file(
+            RINGKASAN_PREDIKSI_PATH,
+            isi,
+            "application/json"
+        )
 
 
 # ---------------------------------------------------------------
@@ -602,8 +655,22 @@ def _update_harga_harian_otomatis():
         HARGA_HARIAN
     )
 
-     # Kosongkan cache agar ringkasan dihitung ulang saat diminta.
+    # Hitung ulang ringkasan berdasarkan data harga terbaru.
     RINGKASAN_PREDIKSI = None
+
+    try:
+        print("[update-harian] Menghitung ulang ringkasan SARIMA...")
+        _t0 = datetime.datetime.now()
+
+        RINGKASAN_PREDIKSI = _hitung_ringkasan_prediksi()
+        _simpan_ringkasan_prediksi(RINGKASAN_PREDIKSI)
+
+        _detik = (datetime.datetime.now() - _t0).total_seconds()
+        print(f"[update-harian] Ringkasan SARIMA diperbarui dalam {_detik:.1f} detik.")
+
+    except Exception as e:
+        RINGKASAN_PREDIKSI = None
+        print(f"[update-harian] Gagal memperbarui ringkasan SARIMA: {e}")
 
     print("[update-harian] Data harga berhasil diperbarui.")
     return True
@@ -1455,13 +1522,25 @@ def api_prediksi_ringkasan():
     global RINGKASAN_PREDIKSI
 
     if RINGKASAN_PREDIKSI is None:
-        print("[prediksi] Menghitung ringkasan SARIMA...")
+        # 1. Coba ambil ringkasan yang sudah tersimpan di Supabase.
+        RINGKASAN_PREDIKSI = _muat_ringkasan_prediksi()
+
+    if RINGKASAN_PREDIKSI is None:
+        # 2. Jika cache belum tersedia, hitung menggunakan SARIMA.
+        print("[prediksi] Cache tidak ditemukan. Menghitung ringkasan SARIMA...")
         _t0 = datetime.datetime.now()
 
         RINGKASAN_PREDIKSI = _hitung_ringkasan_prediksi()
 
         _detik = (datetime.datetime.now() - _t0).total_seconds()
         print(f"[prediksi] Ringkasan selesai dalam {_detik:.1f} detik.")
+
+        # 3. Simpan hasil perhitungan ke Supabase.
+        try:
+            _simpan_ringkasan_prediksi(RINGKASAN_PREDIKSI)
+            print("[prediksi] Ringkasan berhasil disimpan ke cache.")
+        except Exception as e:
+            print(f"[prediksi] Gagal menyimpan cache: {e}")
 
     naik = sorted(
         (h for h in RINGKASAN_PREDIKSI if h["status"] == "naik"),
@@ -1473,8 +1552,10 @@ def api_prediksi_ringkasan():
         key=lambda h: h["persen_perubahan"],
     )[:5]
 
-    return jsonify({"naik_tertinggi": naik, "turun_tertinggi": turun})
-
+    return jsonify({
+        "naik_tertinggi": naik,
+        "turun_tertinggi": turun
+    })
 
 @app.route("/api/prediksi")
 def api_prediksi():
