@@ -2327,12 +2327,23 @@ select:focus {
   }
 
   .nav-brand {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    align-items: center;
+    column-gap: 8px;
+    direction: ltr;
     font-size: 13px;
-    gap: 6px;
+    flex: 1;
+    min-width: 0;
   }
 
   .brand-text {
-    padding-left: 6px;
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0;
     min-width: 0;
     gap: 3px;
   }
@@ -2349,8 +2360,11 @@ select:focus {
   }
 
   .logo-badge {
+    grid-column: 1;
+    grid-row: 1;
     width: 40px;
     height: 40px;
+    justify-self: start;
   }
 
   .logo-badge img {
